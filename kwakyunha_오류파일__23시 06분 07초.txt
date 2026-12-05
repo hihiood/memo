@@ -1,0 +1,458 @@
+[uc-cache] 일치 OK (Chrome v158)
+DOCS_modelChunk not found.
+->new버전으로 동작
+No 'is' chunks with 's' found.
+extracted_text 1. <<5월 5일 공지사항>>@@ 
+2. 네이버 업데이트 일자 5월4일@
+3. 다음 업데이트 예정일 5월 19일@
+4. 5. **2월 1
+프로젝트GPT
+맨위
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\011dea1116f94125a15c630f0ed5b81a.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\e1bc163df915408ba3548976ba279c96.pyd
+Running main() from the .pyd file...
+Captured output: 158
+최신 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\9967055359f046c5928b93dc2f9011de.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 드라이버 버전 :: 158
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 158
+내 드라이버 버전 :: 158
+[버전체크] 크롬=158 최신=158 드라이버=158
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\user1\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=158
+[chrome-launch] chrome_major=158, cd_major=158
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 1.5초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 2.86s
+크롬 all set
+현재 브라우저 언어: ko-KR
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\72f26b7088094983a90489f939c366bc.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\60e46738c3fe43a2bcbcc2a0cc821919.pyd
+Running main() from the .pyd file...
+Captured output: 158
+최신 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\17c93becd95b4e2aa7534f017be9f7d7.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 드라이버 버전 :: 158
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 158
+내 드라이버 버전 :: 158
+[버전체크] 크롬=158 최신=158 드라이버=158
+미추홀구 주안동 에어컨냉난방기설치 수리 
+title 미추홀구 주안동 에어컨냉난방기설치 수리 
+미추홀구 숭의동 에어컨냉난방기설치 수리 
+title 미추홀구 숭의동 에어컨냉난방기설치 수리 
+미추홀구 용현동 에어컨냉난방기설치 수리 
+title 미추홀구 용현동 에어컨냉난방기설치 수리 
+미추홀구 학익동 에어컨냉난방기설치 수리 
+title 미추홀구 학익동 에어컨냉난방기설치 수리 
+미추홀구 도화동 에어컨냉난방기설치 수리 
+title 미추홀구 도화동 에어컨냉난방기설치 수리 
+미추홀구 관교동 에어컨냉난방기설치 수리 
+title 미추홀구 관교동 에어컨냉난방기설치 수리 
+미추홀구 문학동 에어컨냉난방기설치 수리 
+title 미추홀구 문학동 에어컨냉난방기설치 수리 
+남동구 구월동 에어컨냉난방기설치 수리 
+title 남동구 구월동 에어컨냉난방기설치 수리 
+전체 키워드 개수 :
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+✅ 모든 이미지 경로 정상 확인!
+
+[image_prompt_별도] 컬럼 없음 → 기능 비활성화
+엑셀 개수 8
+엑셀에 있는 컬럼들: ['제목', '아이디', '비밀번호', '카테고리', '이미지 경로', '맨 앞 2개 이미지', '홈페이지 주소', '전화번호', '지도', '백링크1', '백링크2', '백링크3', 'IP변경']
+Added_Video_insert,Added_Video_insert [None None None None None None None None]
+Slag_making,Slag_making 0    None
+1    None
+2    None
+3    None
+4    None
+5    None
+6    None
+7    None
+dtype: object
+[시작] 맨 앞 2개 이미지 폴더 점검: 폴더 1곳 / 문제 0건
+operate_check DB access----success!!
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 0
+tkarhdvkf777
+IPaddress_flask https://sgtestflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리 
+----------------------------
+----------------------------
+----------------------------
+check_word :  ['25', '7f']
+selected_elements_raw ['Air conditioner/cooler/heater installation repair in Juan-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Juan-dong, Michuhol-gu', '미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리', 'ko']
+Air conditioner/cooler/heater installation repair in Juan-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Juan-dong, Michuhol-gu
+Air conditioner/cooler/heater installation repair in Juan-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Juan-dong, Michuhol-gu
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/2378ff64-e775-4410-ac9b-9fa9e0567cf5
+[LABSFX-DIAG] title       : Google Flow - 12월 05 - 22:57
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 26개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 crop_16_9 x4' aria='설정 트리거'
+[LABSFX-DIAG]   btn disabled=False text='spark_off' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='image이미지' aria=''
+[LABSFX-DIAG]   btn disabled=False text='videocam동영상' aria=''
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='x1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x2' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x3' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x4' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 6개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <radio> text='image이미지' value='' checked='true'
+[LABSFX-DIAG]   <radio> text='videocam동영상' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x1' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x2' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x3' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x4' value='' checked='true'
+[LABSFX-DIAG] 모델 후보 문구 2개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 확보
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/2378ff64-e775-4410-ac9b-9fa9e0567cf5
+[LABSFX-DIAG] title       : Google Flow - 12월 05 - 22:57
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 29개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 crop_16_9 x4' aria='설정 트리거'
+[LABSFX-DIAG]   btn disabled=False text='spark_off' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='image이미지' aria=''
+[LABSFX-DIAG]   btn disabled=False text='videocam동영상' aria=''
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='x1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x2' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x3' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x4' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana Pro' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 9개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <radio> text='image이미지' value='' checked='true'
+[LABSFX-DIAG]   <radio> text='videocam동영상' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x1' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x2' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x3' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x4' value='' checked='true'
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana Pro' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 5개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana Pro'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] x4 선택: True
+[image_bard] 새 이미지 4장 확보
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260838 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOaJSs5LqZEsxDQRu-tbOOuX37EPeBTqM7vwiEFcpGSC0WTw9JKse3FGFo
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1309708 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOYoxom0xklGaDaufMGte52AHpU3DYMJ9-x8iqkzA8R8wvS9z2T4BuJ332
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260260 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOYW3FjR8bDZKX6QoScl7izpTdex6hujl9uPDxUkUENfdETC7_IRjPx2om
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260288 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOasJDfBiMEjzV7Gyobc2qPegNScp0scbhcP6Y9uUJdRLERrM0JRh1ZJtB
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리 
+----------------------------
+----------------------------
+----------------------------
+check_word :  ['25', '7f']
+selected_elements_raw ['Air conditioner/cooler/heater installation repair in Juan-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Juan-dong, Michuhol-gu', '미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리', 'ko']
+Air conditioner/cooler/heater installation repair in Juan-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Juan-dong, Michuhol-gu
+Air conditioner/cooler/heater installation repair in Juan-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Juan-dong, Michuhol-gu
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/ea13223e-2174-4341-a0ca-1b7e411adaaa
+[LABSFX-DIAG] title       : Google Flow - 12월 05 - 22:59
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 26개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 crop_16_9 x4' aria='설정 트리거'
+[LABSFX-DIAG]   btn disabled=False text='spark_off' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='image이미지' aria=''
+[LABSFX-DIAG]   btn disabled=False text='videocam동영상' aria=''
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='x1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x2' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x3' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x4' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 6개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <radio> text='image이미지' value='' checked='true'
+[LABSFX-DIAG]   <radio> text='videocam동영상' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x1' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x2' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x3' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x4' value='' checked='true'
+[LABSFX-DIAG] 모델 후보 문구 2개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 확보
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/ea13223e-2174-4341-a0ca-1b7e411adaaa
+[LABSFX-DIAG] title       : Google Flow - 12월 05 - 22:59
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 29개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 crop_16_9 x4' aria='설정 트리거'
+[LABSFX-DIAG]   btn disabled=False text='spark_off' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='image이미지' aria=''
+[LABSFX-DIAG]   btn disabled=False text='videocam동영상' aria=''
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='x1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x2' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x3' aria=''
+[LABSFX-DIAG]   btn disabled=False text='x4' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana Pro' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 9개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <radio> text='image이미지' value='' checked='true'
+[LABSFX-DIAG]   <radio> text='videocam동영상' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x1' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x2' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x3' value='' checked='false'
+[LABSFX-DIAG]   <radio> text='x4' value='' checked='true'
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana Pro' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 5개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana Pro'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] x4 선택: True
+[image_bard] 새 이미지 4장 확보
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1259892 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOZunzChLaN6vbWJL_cJOCkNSAdevGmKNrASA1yYYlrT0u2A3vg5EBTPgP
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260527 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOacgkqgwhdmKLDmoNF57KiqYtF1tK6nHe8z-US_4O3ONh0ESmmoUYTybd
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260338 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOa6dFB1uA6zoYZk-rwLRcQF-PlKt9z53l1XpuYVn0foCMZaTl40xobB9l
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260874 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOZuIbtDXX5VK_S2QZhdUfgnOPYqItfIDyGSF8haIHdJziAWT9gC5-JvY2
+이미지 존재함
+IMAGE_PATH_PATH C:\Users\user1\Desktop\블로그\이미지
+image_file Image0.png
+img_sub_send 598288
+체크------이미지
+체크22------이미지
+******************check1
+******************check2
+******************check3
+1
+0
+API 체크 상태 확인
+origin*********!!!!!!!!!!!!!!!!!!!!!***************html-buffer3
+ 
+바드1111111111111111111111111111111111111
+<class 'str'>
+GPT안에서  
+----------------------------import --------
+에러메세지 modify_
+Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+check_word_length 650
+len(kkq) 1
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 1
+tkarhdvkf777
+IPaddress_flask https://sgtestflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  미추홀구 숭의동 에어컨냉난방기설치 수리  미추홀구 숭의동 에어컨냉난방기설치 수리 
+----------------------------
+----------------------------
+----------------------------
+check_word :  ['25', '7f']
+selected_elements_raw ['Air conditioner/cooler/heater installation repair in Sungui-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Sungui-dong, Michuhol-gu', '미추홀구 숭의동 에어컨냉난방기설치 수리  미추홀구 숭의동 에어컨냉난방기설치 수리', 'ko']
+Air conditioner/cooler/heater installation repair in Sungui-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Sungui-dong, Michuhol-gu
+Air conditioner/cooler/heater installation repair in Sungui-dong, Michuhol-gu Air conditioner/cooler/heater installation/repair in Sungui-dong, Michuhol-gu
+----------------------------import --------
+에러메세지 main
+Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x8ab863]
+	(No symbol) [0x7b04c4]
+	(No symbol) [0x5ac670]
+	(No symbol) [0x59b83e]
+	(No symbol) [0x5ba099]
+	(No symbol) [0x6218bc]
+	(No symbol) [0x63f669]
+	(No symbol) [0x61a806]
+	(No symbol) [0x5ecb6a]
+	(No symbol) [0x5ed9f4]
+	(No symbol) [0xd80c74]
+	(No symbol) [0xd9b7cb]
+	(No symbol) [0xa08e22]
+	(No symbol) [0xa113c3]
+	(No symbol) [0x7bf198]
+	(No symbol) [0x7b9d08]
+	(No symbol) [0x7b9eb5]
+	(No symbol) [0x7a5b67]
+	(No symbol) [0x76515d49]
+	(No symbol) [0x7730c88b]
+	(No symbol) [0x7730c811]
+
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+60
+23시 02분 26초
+timeclock_forLoop 60.0
+asdf2 3600
+동작중 0
+시작
+File saved to: C:\Users\user1\Desktop\블로그\logfile.txt
