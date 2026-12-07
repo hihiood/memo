@@ -1,0 +1,545 @@
+[uc-cache] 일치 OK (Chrome v158)
+DOCS_modelChunk not found.
+->new버전으로 동작
+No 'is' chunks with 's' found.
+extracted_text 1. <<5월 5일 공지사항>>@@ 
+2. 네이버 업데이트 일자 5월4일@
+3. 다음 업데이트 예정일 5월 19일@
+4. 5. **2월 1
+학습chatGPT1
+맨위
+profile_input a
+use_chatgpt False
+provider_key naver
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\75df74edacef4736b93fe9dadbf93c3b.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\b2ceedccd10a478d9582f816388f2d69.pyd
+Running main() from the .pyd file...
+Captured output: 158
+최신 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\baea88134e9848d0a1fe2e947d191162.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 드라이버 버전 :: 158
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 158
+내 드라이버 버전 :: 158
+[버전체크] 크롬=158 최신=158 드라이버=158
+busy 감지: 자동 해제 후 진행합니다.
+{insertreplycomment.get()} a
+manual_user_data_dir: C:\Users\user\chromeCookie\Profile a
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=158
+[chrome-launch] chrome_major=158, cd_major=158
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] chromedriver 콘솔 창 숨김 적용
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 0.6초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 1.56s
+크롬 all set
+현재 브라우저 언어: ko-KR
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\188d2a60d69046f9bf661ba4fb41f8c1.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\3cbb1c9c496e471ebd5f2bc9cb3a5af4.pyd
+Running main() from the .pyd file...
+Captured output: 158
+최신 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\efe1a76afbb545a4a1a6c2f128d5b480.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 드라이버 버전 :: 158
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 158
+내 드라이버 버전 :: 158
+[버전체크] 크롬=158 최신=158 드라이버=158
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+전체 키워드 개수 :
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+✅ 모든 이미지 경로 정상 확인!
+
+[image_prompt_별도] 컬럼 없음 → 기능 비활성화
+엑셀 개수 10
+엑셀에 있는 컬럼들: ['제목', '아이디', '비밀번호', '카테고리', '이미지 경로', '맨 앞 2개 이미지', '홈페이지 주소', '전화번호', '지도', '백링크1', '백링크2', '백링크3', 'IP변경']
+Added_Video_insert,Added_Video_insert [None None None None None None None None None None]
+Slag_making,Slag_making 0    None
+1    None
+2    None
+3    None
+4    None
+5    None
+6    None
+7    None
+8    None
+9    None
+dtype: object
+[시작] 맨 앞 2개 이미지 폴더 점검: 폴더 1곳 / 문제 0건
+operate_check DB access----success!!
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 0
+2mt4vjv6
+IPaddress_flask https://sgtestflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  동구 자동차판금도색 동구 자동차판금도색
+----------------------------
+----------------------------
+----------------------------
+check_word :  []
+selected_elements_raw []
+
+
+펼치기 못 본 채 타임아웃 -> fallback
+----------------------------import --------
+에러메세지 main
+Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7db863]
+	(No symbol) [0x6e04c4]
+	(No symbol) [0x4dc4ae]
+	(No symbol) [0x51be37]
+	(No symbol) [0x54a926]
+	(No symbol) [0x545c03]
+	(No symbol) [0x5455d0]
+	(No symbol) [0x4aed31]
+	(No symbol) [0x4af2e3]
+	(No symbol) [0x4af82d]
+	(No symbol) [0xcb0c74]
+	(No symbol) [0xccb7cb]
+	(No symbol) [0x938e22]
+	(No symbol) [0x9413c3]
+	(No symbol) [0x6ef198]
+	(No symbol) [0x4ae480]
+	(No symbol) [0x4adb72]
+	(No symbol) [0xd116c1]
+	(No symbol) [0x76695d49]
+	(No symbol) [0x777cc88b]
+	(No symbol) [0x777cc811]
+
+Traceback (most recent call last):
+  File "Premium_naver_V2171.py", line 16645, in Premium_naver_V2171.resevation_excel
+  File "Premium_naver_V2171.py", line 20441, in Premium_naver_V2171.image_bard_function
+  File "selenium\webdriver\remote\webdriver.py", line 899, in find_elements
+  File "selenium\webdriver\remote\webdriver.py", line 468, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7db863]
+	(No symbol) [0x6e04c4]
+	(No symbol) [0x4dc4ae]
+	(No symbol) [0x51be37]
+	(No symbol) [0x54a926]
+	(No symbol) [0x545c03]
+	(No symbol) [0x5455d0]
+	(No symbol) [0x4aed31]
+	(No symbol) [0x4af2e3]
+	(No symbol) [0x4af82d]
+	(No symbol) [0xcb0c74]
+	(No symbol) [0xccb7cb]
+	(No symbol) [0x938e22]
+	(No symbol) [0x9413c3]
+	(No symbol) [0x6ef198]
+	(No symbol) [0x4ae480]
+	(No symbol) [0x4adb72]
+	(No symbol) [0xd116c1]
+	(No symbol) [0x76695d49]
+	(No symbol) [0x777cc88b]
+	(No symbol) [0x777cc811]
+
+
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+60
+14시 15분 53초
+timeclock_forLoop 60.0
+asdf2 3600
+동작중 0
+프로젝트GPT
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\6bddb5de340040d49fca20ea46a3805f.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\23076c1dbd934bc997a750c21ff1a211.pyd
+Running main() from the .pyd file...
+Captured output: 158
+최신 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\43b4fc82c1dc45efb172d7828de76f49.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 드라이버 버전 :: 158
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 158
+내 드라이버 버전 :: 158
+[버전체크] 크롬=158 최신=158 드라이버=158
+busy 감지: 자동 해제 후 진행합니다.
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\user\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=158
+[chrome-launch] chrome_major=158, cd_major=158
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 0.6초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 1.33s
+크롬 all set
+현재 브라우저 언어: ko-KR
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\8d1dfa8aed144481acc040f5a02372d2.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\c961e1651ee346c58d03e8bc5e7f198d.pyd
+Running main() from the .pyd file...
+Captured output: 158
+최신 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\4d51d87a9f304d6d8f5e9ae0a7961b68.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 드라이버 버전 :: 158
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 158
+내 드라이버 버전 :: 158
+[버전체크] 크롬=158 최신=158 드라이버=158
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+동구 자동차판금도색
+title 동구 자동차판금도색
+전체 키워드 개수 :
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\블로그\이미지
+->valid
+✅ 모든 이미지 경로 정상 확인!
+
+[image_prompt_별도] 컬럼 없음 → 기능 비활성화
+엑셀 개수 10
+엑셀에 있는 컬럼들: ['제목', '아이디', '비밀번호', '카테고리', '이미지 경로', '맨 앞 2개 이미지', '홈페이지 주소', '전화번호', '지도', '백링크1', '백링크2', '백링크3', 'IP변경']
+Added_Video_insert,Added_Video_insert [None None None None None None None None None None]
+Slag_making,Slag_making 0    None
+1    None
+2    None
+3    None
+4    None
+5    None
+6    None
+7    None
+8    None
+9    None
+dtype: object
+[시작] 맨 앞 2개 이미지 폴더 점검: 폴더 1곳 / 문제 0건
+operate_check DB access----success!!
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 0
+2mt4vjv6
+IPaddress_flask https://sgtestflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  동구 자동차판금도색 동구 자동차판금도색
+----------------------------
+----------------------------
+----------------------------
+check_word :  []
+selected_elements_raw []
+
+
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/6d962c00-e82c-46db-9f3c-79b8b370b3a8
+[LABSFX-DIAG] title       : Google Flow - 12월 07 - 14:16
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 22개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='right_panel_open측면 패널 사용' aria='측면 패널 사용'
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='spark' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 0개  <- 모델 목록은 여기
+[LABSFX-DIAG] 모델 후보 문구 1개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 라디오 못찾음 -> 그대로 진행
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/6d962c00-e82c-46db-9f3c-79b8b370b3a8
+[LABSFX-DIAG] title       : Google Flow - 12월 07 - 14:16
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 25개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='right_panel_open측면 패널 사용' aria='측면 패널 사용'
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='spark' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana Pro' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 3개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana Pro' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 4개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana Pro'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] x4 선택: False
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1259939 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOZ3-WiDS_Hnb2leWOmO4xeaJ6SG3bP4I_8-1nahPNsl4UMoWplwb65d3R
+[image_bard] 이미지 아님 status=200 ct=text/html; charset=utf-8 len=1260163 head=b'<!doctype html><' src=https://flow.google.com/asb/ANqvLOacckLqhMz3-czLYeByYI6Px8EtR-6sQ81YNTk-xn4mYdnneElFDbefET
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  동구 자동차판금도색 동구 자동차판금도색
+----------------------------
+----------------------------
+----------------------------
+check_word :  []
+selected_elements_raw []
+
+
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/5aa70147-1827-4626-acce-763d52758299
+[LABSFX-DIAG] title       : Google Flow - 12월 07 - 14:22
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 22개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='right_panel_open측면 패널 사용' aria='측면 패널 사용'
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='spark' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 0개  <- 모델 목록은 여기
+[LABSFX-DIAG] 모델 후보 문구 1개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 라디오 못찾음 -> 그대로 진행
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/5aa70147-1827-4626-acce-763d52758299
+[LABSFX-DIAG] title       : Google Flow - 12월 07 - 14:22
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 25개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='필터링 및 정렬 옵션'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='dashboard 전체 미디어' aria=''
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new 캐릭터' aria=''
+[LABSFX-DIAG]   btn disabled=False text='movie 장면' aria=''
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='right_panel_open측면 패널 사용' aria='측면 패널 사용'
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='spark' aria='Flow 에이전트'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana Pro' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 3개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana Pro' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 4개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana Pro'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] ================ end ================
+[image_bard] x4 선택: False
+시작
+File saved to: C:\Users\user\Desktop\블로그\블로그\logfile.txt
