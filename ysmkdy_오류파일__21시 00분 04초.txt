@@ -1,0 +1,3362 @@
+DOCS_modelChunk not found. -> export 로 재시도
+프로젝트GPT
+findIng_excel_here Premium_Keyword.xlsx
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\mycom\AppData\Local\Temp\b7ec12827b32410f9ee4e8c838b1afb8.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\mycom\AppData\Local\Temp\7005d4c1101f4b28ab2e75e9293bf2a7.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\mycom\AppData\Local\Temp\99724a825c0e489187ee8a97c5f9f9d1.pyd
+Running main() from the .pyd file...
+Captured output: 157
+내 드라이버 버전 :: 157
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 157
+크롬 최신 버전 있음
+드라이버 업데이트 필요
+[드라이버] 크롬 158 용 드라이버 받는 중...
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\mycom\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] 크롬(158) != chromedriver.exe(157) -> 크롬 기준으로 실행
+[chrome-launch] step1 ok: cd_major=158
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] 자동 확보 드라이버 사용: C:\Users\mycom\Desktop\12-15New워드프레스\chromedriver_158.exe
+[chrome-launch] uc 전용 드라이버 사본 준비: C:\Users\mycom\Desktop\12-15New워드프레스\chromedriver_uc_v158.exe
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 1.3초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 1.83s
+크롬 all set
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\mycom\AppData\Local\Temp\6c94da34caad417198c7e2ae4c8edd20.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\mycom\AppData\Local\Temp\f6194140f0b44f13a7f757242d697881.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\mycom\AppData\Local\Temp\75f70ca90e9e46959fc9191f10fbf39d.pyd
+Running main() from the .pyd file...
+Captured output: 157
+내 드라이버 버전 :: 157
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 157
+크롬 최신 버전 있음
+드라이버 업데이트 필요
+안성시 봉산동하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+title 안성시 봉산동하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+하남시 초일동싱크대막힘 기름 덩어리를 제거하고 비용 줄인 현장
+title 하남시 초일동싱크대막힘 기름 덩어리를 제거하고 비용 줄인 현장
+의왕시 고천동공동배관막힘 저렴한 비용으로 빌라 배수 복구한 사례
+title 의왕시 고천동공동배관막힘 저렴한 비용으로 빌라 배수 복구한 사례
+양주시 회정동변기막힘 변기 탈거 없이 작업비 줄여 해결한 사례
+title 양주시 회정동변기막힘 변기 탈거 없이 작업비 줄여 해결한 사례
+포천시 동교동하수구냄새 저렴한 비용으로 악취 발생 지점 해결한 후기
+title 포천시 동교동하수구냄새 저렴한 비용으로 악취 발생 지점 해결한 후기
+여주시 연양동하수구막힘 빠른 출동과 저렴한 작업비로 마무리한 사례
+title 여주시 연양동하수구막힘 빠른 출동과 저렴한 작업비로 마무리한 사례
+동두천시 지행동오수관막힘 저렴한 비용으로 건물 배수 복구한 현장 후기
+title 동두천시 지행동오수관막힘 저렴한 비용으로 건물 배수 복구한 현장 후기
+과천시 갈현동싱크대막힘 당일 방문해 저렴한 작업비로 해결한 사례
+title 과천시 갈현동싱크대막힘 당일 방문해 저렴한 작업비로 해결한 사례
+구리시 토평동하수구역류 긴급 방문해 역류 지점을 찾아낸 작업 사례
+title 구리시 토평동하수구역류 긴급 방문해 역류 지점을 찾아낸 작업 사례
+가평군 북면변기막힘 갑자기 물이 차올라 당일 출동한 현장 후기
+title 가평군 북면변기막힘 갑자기 물이 차올라 당일 출동한 현장 후기
+양평군 양동면배관청소 저렴한 가격으로 배관 속 오염물 제거한 후기
+title 양평군 양동면배관청소 저렴한 가격으로 배관 속 오염물 제거한 후기
+연천군 백학면싱크대역류 설거지 중 넘친 물을 신속히 처리한 사례
+title 연천군 백학면싱크대역류 설거지 중 넘친 물을 신속히 처리한 사례
+팔달구 매교동하수구막힘 바닥에 고인 물을 저렴하게 해결한 후기
+title 팔달구 매교동하수구막힘 바닥에 고인 물을 저렴하게 해결한 후기
+기흥구 상하동정화조막힘 저렴한 작업비로 배수 문제 해결한 현장 후기
+title 기흥구 상하동정화조막힘 저렴한 작업비로 배수 문제 해결한 현장 후기
+권선구 서둔동변기막힘 저렴한 가격으로 이물질 제거한 작업 과정
+title 권선구 서둔동변기막힘 저렴한 가격으로 이물질 제거한 작업 과정
+일산동구 문봉동배관내시경촬영 저렴한 점검비로 막힌 지점 확인한 후기
+title 일산동구 문봉동배관내시경촬영 저렴한 점검비로 막힌 지점 확인한 후기
+강동구 성내동싱크대막힘 물이 고이던 주방을 빠르게 복구한 후기
+title 강동구 성내동싱크대막힘 물이 고이던 주방을 빠르게 복구한 후기
+종로구 가회동하수구역류 배관 공사 없이 비용 줄여 마무리한 현장
+title 종로구 가회동하수구역류 배관 공사 없이 비용 줄여 마무리한 현장
+금천구 시흥동공동배관막힘 여러 세대 불편을 신속히 해결한 작업 후기
+title 금천구 시흥동공동배관막힘 여러 세대 불편을 신속히 해결한 작업 후기
+강남구 논현동변기역류 긴급 출동으로 화장실 배수 복구한 작업 사례
+title 강남구 논현동변기역류 긴급 출동으로 화장실 배수 복구한 작업 사례
+동대문 제기동하수구막힘 추가 공사 없이 비용 줄여 해결한 현장
+title 동대문 제기동하수구막힘 추가 공사 없이 비용 줄여 해결한 현장
+영등포 문래동싱크대막힘 배관 교체 없이 저렴하게 마무리한 작업
+title 영등포 문래동싱크대막힘 배관 교체 없이 저렴하게 마무리한 작업
+노원구 상계동하수구뚫는업체 저렴한 비용으로 긴급 막힘 해결한 후기
+title 노원구 상계동하수구뚫는업체 저렴한 비용으로 긴급 막힘 해결한 후기
+중랑구 묵동변기막힘 수리비 부담 줄이고 정상 배수 확인한 후기
+title 중랑구 묵동변기막힘 수리비 부담 줄이고 정상 배수 확인한 후기
+구로구 신도림동오수관막힘 슬러지 제거로 큰 공사비를 줄인 작업 사례
+title 구로구 신도림동오수관막힘 슬러지 제거로 큰 공사비를 줄인 작업 사례
+은평구 갈현동싱크대역류 배수관 분해 청소로 비용 절감한 작업 후기
+title 은평구 갈현동싱크대역류 배수관 분해 청소로 비용 절감한 작업 후기
+강서구 등촌동하수구막힘 갑작스러운 배수 불량을 당일 처리한 후기
+title 강서구 등촌동하수구막힘 갑작스러운 배수 불량을 당일 처리한 후기
+관악구 인헌동배수관막힘 교체 없이 세척만으로 해결한 작업 사례
+title 관악구 인헌동배수관막힘 교체 없이 세척만으로 해결한 작업 사례
+서대문 남가좌동변기막힘 휴지가 뭉친 배관을 신속하게 뚫어낸 사례
+title 서대문 남가좌동변기막힘 휴지가 뭉친 배관을 신속하게 뚫어낸 사례
+서초구 잠원동하수구역류 갑자기 올라온 물을 당일 해결한 작업 후기
+title 서초구 잠원동하수구역류 갑자기 올라온 물을 당일 해결한 작업 후기
+광진구 구의동싱크대막힘 설거지가 어려웠던 주방 배수 복구 사례
+title 광진구 구의동싱크대막힘 설거지가 어려웠던 주방 배수 복구 사례
+도봉구 방학동하수구막힘 저렴한 가격으로 막힌 구간을 뚫어낸 사례
+title 도봉구 방학동하수구막힘 저렴한 가격으로 막힌 구간을 뚫어낸 사례
+동작구 흑석동하수구고압세척 필요한 구간만 세척해 비용 줄인 사례
+title 동작구 흑석동하수구고압세척 필요한 구간만 세척해 비용 줄인 사례
+중구 광희동변기역류 배관 막힘을 찾아 비용 부담 줄인 해결 후기
+title 중구 광희동변기역류 배관 막힘을 찾아 비용 부담 줄인 해결 후기
+용산구 청파동싱크대막힘 적은 비용으로 배수 호스 막힘 해결한 후기
+title 용산구 청파동싱크대막힘 적은 비용으로 배수 호스 막힘 해결한 후기
+송파구 장지동하수구막힘 수리비 걱정하던 고객님 현장 해결 후기
+title 송파구 장지동하수구막힘 수리비 걱정하던 고객님 현장 해결 후기
+성북구 길음동공동배관막힘 추가 굴착 없이 막힘 해결한 현장 이야기
+title 성북구 길음동공동배관막힘 추가 굴착 없이 막힘 해결한 현장 이야기
+성동구 금호동변기막힘 교체 없이 저렴한 비용으로 해결한 현장
+title 성동구 금호동변기막힘 교체 없이 저렴한 비용으로 해결한 현장
+마포구 아현동싱크대역류 저렴한 비용으로 막힌 호스 교체 없이 해결
+title 마포구 아현동싱크대역류 저렴한 비용으로 막힌 호스 교체 없이 해결
+안성시 옥산동하수구막힘 작은 이물질 제거로 작업비를 아낀 사례
+title 안성시 옥산동하수구막힘 작은 이물질 제거로 작업비를 아낀 사례
+하남시 상산곡동배관내시경촬영 굴착 없이 원인 찾아 해결한 작업 사례
+title 하남시 상산곡동배관내시경촬영 굴착 없이 원인 찾아 해결한 작업 사례
+의왕시 청계동변기막힘 빠른 방문으로 화장실 불편을 해결한 후기
+title 의왕시 청계동변기막힘 빠른 방문으로 화장실 불편을 해결한 후기
+양주시 만송동하수구역류 저렴한 작업비로 배수 흐름 복구한 사례
+title 양주시 만송동하수구역류 저렴한 작업비로 배수 흐름 복구한 사례
+포천시 설운동싱크대막힘 출장 후 간단한 청소로 해결한 현장 이야기
+title 포천시 설운동싱크대막힘 출장 후 간단한 청소로 해결한 현장 이야기
+여주시 창동오수관막힘 빠른 출동으로 오수 흐름 회복한 현장 이야기
+title 여주시 창동오수관막힘 빠른 출동으로 오수 흐름 회복한 현장 이야기
+동두천시 보산동하수구막힘 재방문 후 추가 비용 없이 무상수리한 후기
+title 동두천시 보산동하수구막힘 재방문 후 추가 비용 없이 무상수리한 후기
+과천시 주암동변기역류 저렴한 가격으로 역류 증상 개선한 작업 현장
+title 과천시 주암동변기역류 저렴한 가격으로 역류 증상 개선한 작업 현장
+구리시 사노동배수관막힘 막힌 구간만 청소해 비용 줄인 현장 후기
+title 구리시 사노동배수관막힘 막힌 구간만 청소해 비용 줄인 현장 후기
+가평군 상천역싱크대막힘 막힌 배수구를 저렴하게 뚫어드린 과정
+title 가평군 상천역싱크대막힘 막힌 배수구를 저렴하게 뚫어드린 과정
+양평군 용문읍하수구막힘 저렴한 비용으로 화장실 배수 복구한 사례
+title 양평군 용문읍하수구막힘 저렴한 비용으로 화장실 배수 복구한 사례
+연천군 군남면하수구냄새 트랩 점검 후 추가 공사 없이 해결한 사례
+title 연천군 군남면하수구냄새 트랩 점검 후 추가 공사 없이 해결한 사례
+팔달구 화서동변기막힘 막힘 재발로 방문해 무상수리 진행한 사례
+title 팔달구 화서동변기막힘 막힘 재발로 방문해 무상수리 진행한 사례
+기흥구 보라동싱크대역류 재방문 후 추가 요금 없이 무상수리한 사례
+title 기흥구 보라동싱크대역류 재방문 후 추가 요금 없이 무상수리한 사례
+권선구 세류동하수구막힘 복잡한 공사 없이 빠르게 해결한 현장 후기
+title 권선구 세류동하수구막힘 복잡한 공사 없이 빠르게 해결한 현장 후기
+일산동구 지영동배관청소 최소한의 작업으로 배수 문제 해결한 사례
+title 일산동구 지영동배관청소 최소한의 작업으로 배수 문제 해결한 사례
+강동구 길동변기역류 작업 후 다시 점검해 무상수리한 현장 후기
+title 강동구 길동변기역류 작업 후 다시 점검해 무상수리한 현장 후기
+종로구 연건동싱크대막힘 작업 후 재발 증상 무상수리한 현장 후기
+title 종로구 연건동싱크대막힘 작업 후 재발 증상 무상수리한 현장 후기
+금천구 독산역하수구막힘 막힌 위치를 찾아 저렴하게 처리한 작업
+title 금천구 독산역하수구막힘 막힌 위치를 찾아 저렴하게 처리한 작업
+강남구 일원동하수구뚫는업체 빠른 방문과 합리적인 견적의 작업 사례
+title 강남구 일원동하수구뚫는업체 빠른 방문과 합리적인 견적의 작업 사례
+동대문 용두동변기막힘 합리적인 작업비로 물 내림 회복한 후기
+title 동대문 용두동변기막힘 합리적인 작업비로 물 내림 회복한 후기
+영등포 문래역하수구막힘 비용 부담 줄이고 배수 문제 해결한 후기
+title 영등포 문래역하수구막힘 비용 부담 줄이고 배수 문제 해결한 후기
+노원구 태릉입구역하수구막힘 물이 넘치기 전 신속하게 뚫어드린 사례
+title 노원구 태릉입구역하수구막힘 물이 넘치기 전 신속하게 뚫어드린 사례
+중랑구 봉화산역싱크대막힘 저렴한 수리를 위한 배수관 증상 구별법
+title 중랑구 봉화산역싱크대막힘 저렴한 수리를 위한 배수관 증상 구별법
+구로구 오류동변기막힘 변기 탈거 여부에 따라 달라지는 작업비
+title 구로구 오류동변기막힘 변기 탈거 여부에 따라 달라지는 작업비
+은평구 구산동하수구막힘 출장 비용과 실제 작업비는 왜 달라질까
+title 은평구 구산동하수구막힘 출장 비용과 실제 작업비는 왜 달라질까
+강서구 우장산동공동배관막힘 수리 비용은 누가 부담하는지 확인하기
+title 강서구 우장산동공동배관막힘 수리 비용은 누가 부담하는지 확인하기
+관악구 낙성대동싱크대역류 배수 호스 막힘과 공동배관 문제 구별 방법
+title 관악구 낙성대동싱크대역류 배수 호스 막힘과 공동배관 문제 구별 방법
+서대문 연희동하수구고압세척 저렴한 가격과 적정 작업 범위 확인법
+title 서대문 연희동하수구고압세척 저렴한 가격과 적정 작업 범위 확인법
+서초구 서초동변기막힘 저렴한 비용으로 해결 가능한 막힘 유형은
+title 서초구 서초동변기막힘 저렴한 비용으로 해결 가능한 막힘 유형은
+광진구 군자동하수구역류 저렴하게 해결하려면 어느 배관부터 점검할까
+title 광진구 군자동하수구역류 저렴하게 해결하려면 어느 배관부터 점검할까
+도봉구 쌍문역하수구막힘 저렴한 비용으로 당일 뚫어드린 작업 후기
+title 도봉구 쌍문역하수구막힘 저렴한 비용으로 당일 뚫어드린 작업 후기
+동작구 대방동변기막힘 저렴한 비용으로 급한 막힘 해결한 작업 후기
+title 동작구 대방동변기막힘 저렴한 비용으로 급한 막힘 해결한 작업 후기
+중구 소공동싱크대막힘 저렴한 가격으로 주방 배수구 뚫어드린 후기
+title 중구 소공동싱크대막힘 저렴한 가격으로 주방 배수구 뚫어드린 후기
+용산구 용문동하수구역류 저렴한 비용으로 바닥 오수 문제 해결한 후기
+title 용산구 용문동하수구역류 저렴한 비용으로 바닥 오수 문제 해결한 후기
+송파구 송파동배수관막힘 저렴한 가격으로 오래된 배관 뚫어낸 후기
+title 송파구 송파동배수관막힘 저렴한 가격으로 오래된 배관 뚫어낸 후기
+성북구 동선동싱크대역류 저렴한 가격으로 주방 역류 해결한 현장 후기
+title 성북구 동선동싱크대역류 저렴한 가격으로 주방 역류 해결한 현장 후기
+성동구 성수동하수구막힘 예상보다 적은 금액으로 해결한 현장 이야기
+title 성동구 성수동하수구막힘 예상보다 적은 금액으로 해결한 현장 이야기
+마포구 도화동변기역류 저렴한 작업비로 오수 역류 해결한 현장 후기
+title 마포구 도화동변기역류 저렴한 작업비로 오수 역류 해결한 현장 후기
+안성시싱크대막힘 기름 덩어리를 제거하고 비용 줄인 현장
+title 안성시싱크대막힘 기름 덩어리를 제거하고 비용 줄인 현장
+하남시공동배관막힘 저렴한 비용으로 빌라 배수 복구한 사례
+title 하남시공동배관막힘 저렴한 비용으로 빌라 배수 복구한 사례
+의왕시변기막힘 변기 탈거 없이 작업비 줄여 해결한 사례
+title 의왕시변기막힘 변기 탈거 없이 작업비 줄여 해결한 사례
+양주시하수구냄새 저렴한 비용으로 악취 발생 지점 해결한 후기
+title 양주시하수구냄새 저렴한 비용으로 악취 발생 지점 해결한 후기
+포천시하수구막힘 빠른 출동과 저렴한 작업비로 마무리한 사례
+title 포천시하수구막힘 빠른 출동과 저렴한 작업비로 마무리한 사례
+여주시오수관막힘 저렴한 비용으로 건물 배수 복구한 현장 후기
+title 여주시오수관막힘 저렴한 비용으로 건물 배수 복구한 현장 후기
+동두천시싱크대막힘 당일 방문해 저렴한 작업비로 해결한 사례
+title 동두천시싱크대막힘 당일 방문해 저렴한 작업비로 해결한 사례
+과천시하수구역류 긴급 방문해 역류 지점을 찾아낸 작업 사례
+title 과천시하수구역류 긴급 방문해 역류 지점을 찾아낸 작업 사례
+구리시변기막힘 갑자기 물이 차올라 당일 출동한 현장 후기
+title 구리시변기막힘 갑자기 물이 차올라 당일 출동한 현장 후기
+가평군배관청소 저렴한 가격으로 배관 속 오염물 제거한 후기
+title 가평군배관청소 저렴한 가격으로 배관 속 오염물 제거한 후기
+양평군싱크대역류 설거지 중 넘친 물을 신속히 처리한 사례
+title 양평군싱크대역류 설거지 중 넘친 물을 신속히 처리한 사례
+연천군하수구막힘 바닥에 고인 물을 저렴하게 해결한 후기
+title 연천군하수구막힘 바닥에 고인 물을 저렴하게 해결한 후기
+팔달구정화조막힘 저렴한 작업비로 배수 문제 해결한 현장 후기
+title 팔달구정화조막힘 저렴한 작업비로 배수 문제 해결한 현장 후기
+기흥구변기막힘 저렴한 가격으로 이물질 제거한 작업 과정
+title 기흥구변기막힘 저렴한 가격으로 이물질 제거한 작업 과정
+권선구배관내시경촬영 저렴한 점검비로 막힌 지점 확인한 후기
+title 권선구배관내시경촬영 저렴한 점검비로 막힌 지점 확인한 후기
+일산동구싱크대막힘 물이 고이던 주방을 빠르게 복구한 후기
+title 일산동구싱크대막힘 물이 고이던 주방을 빠르게 복구한 후기
+강동구하수구역류 배관 공사 없이 비용 줄여 마무리한 현장
+title 강동구하수구역류 배관 공사 없이 비용 줄여 마무리한 현장
+종로구공동배관막힘 여러 세대 불편을 신속히 해결한 작업 후기
+title 종로구공동배관막힘 여러 세대 불편을 신속히 해결한 작업 후기
+금천구변기역류 긴급 출동으로 화장실 배수 복구한 작업 사례
+title 금천구변기역류 긴급 출동으로 화장실 배수 복구한 작업 사례
+강남구하수구막힘 추가 공사 없이 비용 줄여 해결한 현장
+title 강남구하수구막힘 추가 공사 없이 비용 줄여 해결한 현장
+동대문싱크대막힘 배관 교체 없이 저렴하게 마무리한 작업
+title 동대문싱크대막힘 배관 교체 없이 저렴하게 마무리한 작업
+영등포하수구뚫는업체 저렴한 비용으로 긴급 막힘 해결한 후기
+title 영등포하수구뚫는업체 저렴한 비용으로 긴급 막힘 해결한 후기
+노원구변기막힘 수리비 부담 줄이고 정상 배수 확인한 후기
+title 노원구변기막힘 수리비 부담 줄이고 정상 배수 확인한 후기
+중랑구오수관막힘 슬러지 제거로 큰 공사비를 줄인 작업 사례
+title 중랑구오수관막힘 슬러지 제거로 큰 공사비를 줄인 작업 사례
+구로구싱크대역류 배수관 분해 청소로 비용 절감한 작업 후기
+title 구로구싱크대역류 배수관 분해 청소로 비용 절감한 작업 후기
+은평구하수구막힘 갑작스러운 배수 불량을 당일 처리한 후기
+title 은평구하수구막힘 갑작스러운 배수 불량을 당일 처리한 후기
+강서구배수관막힘 교체 없이 세척만으로 해결한 작업 사례
+title 강서구배수관막힘 교체 없이 세척만으로 해결한 작업 사례
+관악구변기막힘 휴지가 뭉친 배관을 신속하게 뚫어낸 사례
+title 관악구변기막힘 휴지가 뭉친 배관을 신속하게 뚫어낸 사례
+서대문하수구역류 갑자기 올라온 물을 당일 해결한 작업 후기
+title 서대문하수구역류 갑자기 올라온 물을 당일 해결한 작업 후기
+서초구싱크대막힘 설거지가 어려웠던 주방 배수 복구 사례
+title 서초구싱크대막힘 설거지가 어려웠던 주방 배수 복구 사례
+광진구하수구막힘 저렴한 가격으로 막힌 구간을 뚫어낸 사례
+title 광진구하수구막힘 저렴한 가격으로 막힌 구간을 뚫어낸 사례
+도봉구하수구고압세척 필요한 구간만 세척해 비용 줄인 사례
+title 도봉구하수구고압세척 필요한 구간만 세척해 비용 줄인 사례
+동작구변기역류 배관 막힘을 찾아 비용 부담 줄인 해결 후기
+title 동작구변기역류 배관 막힘을 찾아 비용 부담 줄인 해결 후기
+중구싱크대막힘 적은 비용으로 배수 호스 막힘 해결한 후기
+title 중구싱크대막힘 적은 비용으로 배수 호스 막힘 해결한 후기
+용산구하수구막힘 수리비 걱정하던 고객님 현장 해결 후기
+title 용산구하수구막힘 수리비 걱정하던 고객님 현장 해결 후기
+송파구공동배관막힘 추가 굴착 없이 막힘 해결한 현장 이야기
+title 송파구공동배관막힘 추가 굴착 없이 막힘 해결한 현장 이야기
+성북구변기막힘 교체 없이 저렴한 비용으로 해결한 현장
+title 성북구변기막힘 교체 없이 저렴한 비용으로 해결한 현장
+성동구싱크대역류 저렴한 비용으로 막힌 호스 교체 없이 해결
+title 성동구싱크대역류 저렴한 비용으로 막힌 호스 교체 없이 해결
+마포구하수구막힘 작은 이물질 제거로 작업비를 아낀 사례
+title 마포구하수구막힘 작은 이물질 제거로 작업비를 아낀 사례
+안성시배관내시경촬영 굴착 없이 원인 찾아 해결한 작업 사례
+title 안성시배관내시경촬영 굴착 없이 원인 찾아 해결한 작업 사례
+하남시변기막힘 빠른 방문으로 화장실 불편을 해결한 후기
+title 하남시변기막힘 빠른 방문으로 화장실 불편을 해결한 후기
+의왕시하수구역류 저렴한 작업비로 배수 흐름 복구한 사례
+title 의왕시하수구역류 저렴한 작업비로 배수 흐름 복구한 사례
+양주시싱크대막힘 출장 후 간단한 청소로 해결한 현장 이야기
+title 양주시싱크대막힘 출장 후 간단한 청소로 해결한 현장 이야기
+포천시오수관막힘 빠른 출동으로 오수 흐름 회복한 현장 이야기
+title 포천시오수관막힘 빠른 출동으로 오수 흐름 회복한 현장 이야기
+여주시하수구막힘 재방문 후 추가 비용 없이 무상수리한 후기
+title 여주시하수구막힘 재방문 후 추가 비용 없이 무상수리한 후기
+동두천시변기역류 저렴한 가격으로 역류 증상 개선한 작업 현장
+title 동두천시변기역류 저렴한 가격으로 역류 증상 개선한 작업 현장
+과천시배수관막힘 막힌 구간만 청소해 비용 줄인 현장 후기
+title 과천시배수관막힘 막힌 구간만 청소해 비용 줄인 현장 후기
+구리시싱크대막힘 막힌 배수구를 저렴하게 뚫어드린 과정
+title 구리시싱크대막힘 막힌 배수구를 저렴하게 뚫어드린 과정
+가평군하수구막힘 저렴한 비용으로 화장실 배수 복구한 사례
+title 가평군하수구막힘 저렴한 비용으로 화장실 배수 복구한 사례
+양평군하수구냄새 트랩 점검 후 추가 공사 없이 해결한 사례
+title 양평군하수구냄새 트랩 점검 후 추가 공사 없이 해결한 사례
+연천군변기막힘 막힘 재발로 방문해 무상수리 진행한 사례
+title 연천군변기막힘 막힘 재발로 방문해 무상수리 진행한 사례
+팔달구싱크대역류 재방문 후 추가 요금 없이 무상수리한 사례
+title 팔달구싱크대역류 재방문 후 추가 요금 없이 무상수리한 사례
+기흥구하수구막힘 복잡한 공사 없이 빠르게 해결한 현장 후기
+title 기흥구하수구막힘 복잡한 공사 없이 빠르게 해결한 현장 후기
+권선구배관청소 최소한의 작업으로 배수 문제 해결한 사례
+title 권선구배관청소 최소한의 작업으로 배수 문제 해결한 사례
+일산동구변기역류 작업 후 다시 점검해 무상수리한 현장 후기
+title 일산동구변기역류 작업 후 다시 점검해 무상수리한 현장 후기
+강동구싱크대막힘 작업 후 재발 증상 무상수리한 현장 후기
+title 강동구싱크대막힘 작업 후 재발 증상 무상수리한 현장 후기
+종로구하수구막힘 막힌 위치를 찾아 저렴하게 처리한 작업
+title 종로구하수구막힘 막힌 위치를 찾아 저렴하게 처리한 작업
+금천구하수구뚫는업체 빠른 방문과 합리적인 견적의 작업 사례
+title 금천구하수구뚫는업체 빠른 방문과 합리적인 견적의 작업 사례
+강남구변기막힘 합리적인 작업비로 물 내림 회복한 후기
+title 강남구변기막힘 합리적인 작업비로 물 내림 회복한 후기
+동대문하수구막힘 비용 부담 줄이고 배수 문제 해결한 후기
+title 동대문하수구막힘 비용 부담 줄이고 배수 문제 해결한 후기
+영등포하수구막힘 물이 넘치기 전 신속하게 뚫어드린 사례
+title 영등포하수구막힘 물이 넘치기 전 신속하게 뚫어드린 사례
+노원구싱크대막힘 저렴한 수리를 위한 배수관 증상 구별법
+title 노원구싱크대막힘 저렴한 수리를 위한 배수관 증상 구별법
+중랑구변기막힘 변기 탈거 여부에 따라 달라지는 작업비
+title 중랑구변기막힘 변기 탈거 여부에 따라 달라지는 작업비
+구로구하수구막힘 출장 비용과 실제 작업비는 왜 달라질까
+title 구로구하수구막힘 출장 비용과 실제 작업비는 왜 달라질까
+은평구공동배관막힘 수리 비용은 누가 부담하는지 확인하기
+title 은평구공동배관막힘 수리 비용은 누가 부담하는지 확인하기
+강서구싱크대역류 배수 호스 막힘과 공동배관 문제 구별 방법
+title 강서구싱크대역류 배수 호스 막힘과 공동배관 문제 구별 방법
+관악구하수구고압세척 저렴한 가격과 적정 작업 범위 확인법
+title 관악구하수구고압세척 저렴한 가격과 적정 작업 범위 확인법
+서대문변기막힘 저렴한 비용으로 해결 가능한 막힘 유형은
+title 서대문변기막힘 저렴한 비용으로 해결 가능한 막힘 유형은
+서초구하수구역류 저렴하게 해결하려면 어느 배관부터 점검할까
+title 서초구하수구역류 저렴하게 해결하려면 어느 배관부터 점검할까
+광진구하수구막힘 저렴한 비용으로 당일 뚫어드린 작업 후기
+title 광진구하수구막힘 저렴한 비용으로 당일 뚫어드린 작업 후기
+도봉구변기막힘 저렴한 비용으로 급한 막힘 해결한 작업 후기
+title 도봉구변기막힘 저렴한 비용으로 급한 막힘 해결한 작업 후기
+동작구싱크대막힘 저렴한 가격으로 주방 배수구 뚫어드린 후기
+title 동작구싱크대막힘 저렴한 가격으로 주방 배수구 뚫어드린 후기
+중구하수구역류 저렴한 비용으로 바닥 오수 문제 해결한 후기
+title 중구하수구역류 저렴한 비용으로 바닥 오수 문제 해결한 후기
+용산구배수관막힘 저렴한 가격으로 오래된 배관 뚫어낸 후기
+title 용산구배수관막힘 저렴한 가격으로 오래된 배관 뚫어낸 후기
+송파구싱크대역류 저렴한 가격으로 주방 역류 해결한 현장 후기
+title 송파구싱크대역류 저렴한 가격으로 주방 역류 해결한 현장 후기
+성북구하수구막힘 예상보다 적은 금액으로 해결한 현장 이야기
+title 성북구하수구막힘 예상보다 적은 금액으로 해결한 현장 이야기
+성동구변기역류 저렴한 작업비로 오수 역류 해결한 현장 후기
+title 성동구변기역류 저렴한 작업비로 오수 역류 해결한 현장 후기
+마포구하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+title 마포구하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+
+title 
+전체 키워드 개수 :
+엑셀 개수 156
+1--now_device_check 03FF0210-04E0-0576-6A06-830700080009
+1--device_check_DB 52006B9C-C707-0000-0000-000000000000
+operate_check DB access----success!!
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 0
+ysmkdy@naver.com
+IPaddress_flask https://vmwareflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+----------------------------import --------
+에러메세지33
+name 'response' is not defined
+선택된 파일: C:\Users\mycom\Desktop\image2\하수구막힘동대문하수구막힘 치킨가게 기름으로 인한 배관막힘 (1).jpg
+image0.png로 저장 완료.
+chef 안성시 봉산동하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+iphone_dirs []
+아이폰 관련 폴더가 없습니다.
+IMAGE_PATH_PATH C:\Users\mycom\Desktop\image2
+image_file Image0.png
+img_sub_send 267428
+체크------이미지
+체크22------이미지
+******************check1
+******************check2
+******************check3
+1
+0
+API 체크 상태 확인
+keyword_excel_CONTENTS[keyword_counter] None
+keyword_excel_CONTENTS[keyword_counter] none인경우
+keyword_excel_MAIN_LINK[keyword_counter] none인경우
+driver_gpt23 None
+[_kill_gpt_profile_chrome] 종료된 프로세스 10개, 프로필=C:\Users\mycom\chromeCookie\Profile chatGPT10
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 1.8초)
+[프로젝트GPT] "WP블로그프로젝트" 열림: https://chatgpt.com/g/g-p-6abdce998e148191a05dcb71f4db3a7f/project
+[재시작] 프로젝트GPT -> https://chatgpt.com/g/g-p-6abdce998e148191a05dcb71f4db3a7f/project
+[재시작] 성공
+bring_window 에러
+체크3
+[프로젝트GPT] "WP블로그프로젝트" 열림: https://chatgpt.com/g/g-p-6abdce998e148191a05dcb71f4db3a7f/project
+[프로젝트GPT] 결정: 선택='프로젝트GPT' / 프로젝트모드=True / 프로젝트='WP블로그프로젝트' / 사용주소='https://chatgpt.com/g/g-p-6abdce998e148191a05dcb71f4db3a7f/project'
+ID_gmemo https://chatgpt.com/g/g-p-6abdce998e148191a05dcb71f4db3a7f/project
+체크4
+현재 URL: https://chatgpt.com/g/g-p-6abdce998e148191a05dcb71f4db3a7f/project
+수집된 텍스트: 주제 : 안성시 봉산동하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기 / 수집한 글은 다음과 같아 :  - / <h2 style='font-size:26px;' align='left'> 태그를 총 4개 만들어줘 /  블로그에 작성할 내용이야 글을 최대한 길게 써주고 <h2>가 다음에  관련된 내용을 1500자에서 2000자가 되게 길게 작성해줘/ <b> 또는 <li> 또는 <table border='1' style="text-align:center"> <th style="background-color: lightblue; text-align:center">를 꼭 넣어줘 없으면 글이 단조로워서 안좋아 /글 구성은 1개 [[전체 제목(20자30자)]] 과 4개 소제목 내용 이렇게 작성해줘 / @@@전체 글 시작 , [[전체 제목(20자30자)]], 내용 전체 글 끝@@@ 구성으로 시작과 끝을 알려줘 / 그리고 글 맨 마지막에 <h2 style='font-size:26px;' align='left'>자주 묻는 질문</h2> 를 하나 추가하고 그 바로 아래에 질문답변 3개를 다음 형식 그대로 작성해줘 <div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 질문</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 답변</div></div> / 질문답변 안에서는 <b> 와 <br> 을 쓰지 말고 위 div 구조만 사용해줘 / 답변은 각각 150자에서 250자로 작성해줘 / 본문 소제목은 질문형으로 만들지 말고 서술형으로 만들어줘 / 자주 묻는 질문은 반드시 글의 맨 마지막에 한 번만 넣어줘--봉산동하수구고압세척 라는 말은 문장에 자연스럽게None번 나오게 재작성 해줘
+>>체1
+>>체2
+>>체3
+---체
+사이드바 보기
+---끝
+---체
+사이드바 숨기기
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+사용량
+---끝
+---체
+프로필 메뉴 열기
+---끝
+---체
+모드 전환, 현재 모드: ChatGPT
+---끝
+---체
+검색
+---끝
+---체
+사이드바 숨기기
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+스페이스에서 작성
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+채팅 사이드바 옵션
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+새 채팅
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+프로젝트 사이드바 옵션
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+새 프로젝트 추가
+---끝
+---체
+WP블로그프로젝트 프로젝트 액션
+---끝
+---체
+WP블로그프로젝트에서 새 채팅
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+채팅 고정
+---끝
+---체
+채팅 액션
+---끝
+---체
+None
+---끝
+---체
+프로필 메뉴 열기
+---끝
+---체
+사용량
+---끝
+---체
+사이드바 보기
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+WP블로그프로젝트의 아이콘과 색상 변경
+---끝
+---체
+None
+---끝
+---체
+None
+---끝
+---체
+프로젝트 액션
+---끝
+---체
+파일 등 추가
+---끝
+---체
+펼치기
+---끝
+---체
+ChatGPT 모델 선택
+---끝
+---체
+음성 입력
+---끝
+---체
+보내기
+---끝
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+---체
+----------------------------import --------
+에러메세지 mine gpt -while check1
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=158.0.8127.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x9a33a3]
+	(No symbol) [0x8aa264]
+	(No symbol) [0x6ac360]
+	(No symbol) [0x6b31ad]
+	(No symbol) [0x6b549f]
+	(No symbol) [0x7407d6]
+	(No symbol) [0x71a75c]
+	(No symbol) [0x73fa73]
+	(No symbol) [0x71a4f6]
+	(No symbol) [0x6ec85a]
+	(No symbol) [0x6ed6e4]
+	(No symbol) [0xe6a354]
+	(No symbol) [0xe8849b]
+	(No symbol) [0xaf9e02]
+	(No symbol) [0xb02333]
+	(No symbol) [0x8b8e18]
+	(No symbol) [0x8b3988]
+	(No symbol) [0x8b3b35]
+	(No symbol) [0x89f927]
+	(No symbol) [0x76ab5d49]
+	(No symbol) [0x772cc88b]
+	(No symbol) [0x772cc811]
+
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+답변 중지 버튼이 감지되었습니다. 10초 대기합니다. in gpt
+----------------------------import --------
+에러메세지 mine gpt -while check2 -> 문제 안됨
+중지버튼 없음(답변 완료)
+[GPT-DONE] MINE 끝표시 확인 / 10749자 / 추가대기 6초 / 생성중=False / 시작=True 끝=True
+collected_text @@@전체 글 시작
+[[안성시 봉산동하수구고압세척 저렴한 찌꺼기 제거 후기]]
+
+<h2 style='font-size:26px;' align='left'>하수구에 쌓인 찌꺼기로 발생하는 배수 불량 현상</h2>
+
+안성시 봉산동에서 주택이나 상가를 관리하다 보면 평소에는 문제없이 사용하던 하수구의 물이 갑자기 느리게 내려가거나 배수구 주변에서 불쾌한 냄새가 올라오는 상황을 경험할 수 있습니다. 처음에는 일시적인 현상이라고 생각하여 물을 여러 차례 흘려보내기도 하지만 배관 내부에 찌꺼기가 많이 쌓여 있다면 시간이 지날수록 증상이 심해질 수 있습니다. 이번 글에서는 실제 작업 자료가 별도로 제공되지 않아 일반적인 하수구 막힘 현장을 바탕으로 저렴한 가격에 고압세척을 진행하는 가상의 작업 사례와 관리 방법을 소개하겠습니다.
+<br><br>
+봉산동하수구고압세척이 필요한 대표적인 상황은 배관 내부에 기름때와 생활 오염물이 오랫동안 쌓이면서 물이 지나가는 통로가 좁아진 경우입니다. 주방에서 사용한 기름이나 음식물 찌꺼기, 욕실에서 발생하는 비누 찌꺼기와 머리카락 등이 배관 안쪽에 달라붙으면 처음에는 물이 조금씩 내려가다가 나중에는 배수 자체가 어려워질 수 있습니다.
+<br><br>
+특히 여러 배수시설이 하나의 배관으로 연결된 건물에서는 특정 장소에서 물을 사용했을 때 다른 장소의 하수구에서 물이 올라오는 현상이 나타나기도 합니다. 싱크대에서 설거지를 하는 동안 화장실 바닥 배수구에서 꾸르륵거리는 소리가 들리거나 세탁기를 사용했을 때 베란다 하수구로 물이 넘친다면 연결 배관의 상태를 확인하는 것이 좋습니다.
+<br><br>
+<b>하수구 내부에 찌꺼기가 쌓였을 때 나타나는 대표적인 증상</b>
+<br>
+<li>물을 사용하고 난 뒤 배수구 주변에 물이 오랫동안 고여 있는 현상</li>
+<li>싱크대와 욕실에서 물이 내려가는 속도가 이전보다 느려지는 현상</li>
+<li>하수구에서 꾸르륵거리는 소리와 함께 기포가 올라오는 현상</li>
+<li>배수구를 청소해도 불쾌한 하수구 냄새가 반복되는 현상</li>
+<li>많은 양의 물을 한꺼번에 사용하면 오수가 역류하는 현상</li>
+<br>
+이러한 증상이 나타났다고 해서 반드시 고가의 배관 공사가 필요한 것은 아닙니다. 배수구 입구에 쌓인 이물질이 원인이라면 간단한 청소로 해결할 수 있으며, 배관 깊숙한 곳에 형성된 기름 덩어리나 침전물이 원인이라면 적절한 장비를 활용한 세척으로 배수 기능을 회복할 수 있습니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">막힘 원인</th><th style="background-color: lightblue; text-align:center">주요 특징</th><th style="background-color: lightblue; text-align:center">점검 방법</th></tr>
+<tr><td>기름때</td><td>배관 내부에 단단하게 부착</td><td>내시경 및 배수 점검</td></tr>
+<tr><td>음식물 찌꺼기</td><td>배수 속도 저하</td><td>이물질 제거</td></tr>
+<tr><td>토사 및 침전물</td><td>배관 하부에 퇴적</td><td>배관 내부 확인</td></tr>
+<tr><td>복합 오염물</td><td>반복적인 막힘과 역류</td><td>고압세척 검토</td></tr>
+</table>
+<br>
+하수구가 막혔을 때 비용을 줄이려면 무조건 강력한 장비를 사용하는 것보다 막힘의 위치와 원인을 먼저 파악해야 합니다. 배관 입구의 문제인지, 건물 내부의 연결 배관 문제인지, 외부로 이어지는 메인 배관의 문제인지에 따라 필요한 작업 범위가 달라지기 때문입니다.
+<br><br>
+봉산동하수구고압세척 작업에서도 이러한 구분이 중요합니다. 배관 전체를 교체하거나 바닥을 철거하지 않고도 오염물을 제거하여 정상적인 물 흐름을 확보할 수 있는 경우가 있기 때문입니다. 반대로 배관이 파손되었거나 심하게 변형된 상태라면 세척만으로 해결하기 어려울 수 있으므로 사전 점검을 통해 적합한 작업 방법을 선택해야 합니다.
+<br><br>
+물이 조금이라도 내려간다는 이유로 점검을 미루는 것도 주의해야 합니다. 배관 내부에 남아 있는 찌꺼기가 계속해서 새로운 오염물을 붙잡으면서 막힘 범위가 확대될 수 있습니다. 초기 배수 불량 단계에서 필요한 부분만 정비하면 작업 시간과 비용을 함께 줄이는 데 도움이 됩니다. 작은 이상 증상부터 확인하는 것이 불필요한 지출을 예방하는 첫 번째 관리 방법입니다.
+
+<h2 style='font-size:26px;' align='left'>배관 내부 점검과 합리적인 고압세척 작업 과정</h2>
+
+하수구 막힘을 해결하는 과정에서 가장 중요한 부분은 배관 내부의 상태를 정확하게 확인하는 것입니다. 안성시 봉산동의 일반적인 배수 불량 현장을 예로 들면 먼저 고객이 불편을 느끼는 장소와 증상이 시작된 시점을 확인하고, 어떤 배수시설을 사용할 때 문제가 발생하는지 살펴보는 과정부터 진행할 수 있습니다.
+<br><br>
+주방 싱크대에서만 물이 내려가지 않는다면 주방 전용 배수관을 우선적으로 확인하고, 욕실과 베란다 등 여러 장소에서 동시에 배수 불량이 발생한다면 공동으로 연결된 배관까지 점검 범위를 확대해야 합니다. 이러한 과정 없이 처음부터 넓은 구간의 고압세척을 진행하면 실제로 필요한 작업보다 비용이 높아질 수 있습니다.
+<br><br>
+봉산동하수구고압세척 작업은 배관의 재질과 굵기, 연결 구조, 오염물의 종류 등을 고려하여 진행하는 것이 중요합니다. 고압세척 장비는 압축된 물을 전용 노즐로 분사하여 배관 벽면에 붙어 있는 오염물을 분리하고 배출하는 방식입니다. 단순히 막힌 부분에 구멍을 만드는 것과 달리 배관 내부에 남아 있는 찌꺼기를 함께 제거하는 데 도움이 됩니다.
+<br><br>
+<b>효율적인 하수구 고압세척 작업 순서</b>
+<br>
+<li>배수 불량이 발생한 위치와 사용 환경을 확인합니다.</li>
+<li>배수구 입구와 연결 배관의 상태를 점검합니다.</li>
+<li>필요한 경우 배관 내시경을 활용하여 오염물의 위치를 확인합니다.</li>
+<li>배관 상태에 적합한 세척 범위와 예상 비용을 안내합니다.</li>
+<li>전용 장비를 이용하여 배관 내부의 찌꺼기를 제거합니다.</li>
+<li>세척 후 배수 시험을 통해 물의 흐름과 역류 여부를 확인합니다.</li>
+<br>
+고압세척 과정에서는 배관의 상태에 맞는 압력 조절이 필요합니다. 오래된 배관이나 연결부가 약해진 배관에 무리하게 높은 압력을 가하면 손상이 발생할 수 있으므로 전문적인 판단을 바탕으로 장비를 사용해야 합니다. 오염물이 많이 쌓여 있다고 해서 처음부터 최대 압력으로 작업하는 것이 좋은 방법은 아닙니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">작업 단계</th><th style="background-color: lightblue; text-align:center">주요 작업 내용</th></tr>
+<tr><td>초기 점검</td><td>막힘 위치와 배수 상태 확인</td></tr>
+<tr><td>내부 확인</td><td>기름때와 침전물의 축적 상태 파악</td></tr>
+<tr><td>장비 선정</td><td>배관 구조에 적합한 장비 선택</td></tr>
+<tr><td>고압세척</td><td>배관 벽면에 부착된 오염물 제거</td></tr>
+<tr><td>마무리 점검</td><td>배수 흐름과 누수 및 역류 여부 확인</td></tr>
+</table>
+<br>
+배관 내부에 오랫동안 쌓인 기름때는 일반적인 배수구 청소만으로 제거하기 어려울 수 있습니다. 기름 성분이 식으면서 굳어지고 여기에 음식물 찌꺼기와 각종 오염물이 달라붙으면 단단한 덩어리가 형성되기 때문입니다. 이런 경우에는 막힌 부분만 관통시키는 것보다 주변에 남아 있는 오염물까지 제거하는 작업이 재발 가능성을 낮추는 데 유리합니다.
+<br><br>
+세척 과정에서 분리된 찌꺼기는 적절한 배출 경로를 확보하여 처리해야 합니다. 제거된 오염물이 다른 배관 구간으로 이동하면서 새로운 막힘을 일으키지 않도록 배출 상태를 확인하는 것도 중요합니다. 작업 전후의 배관 상태를 비교할 수 있다면 어떤 부분이 개선되었는지 이해하기에도 좋습니다.
+<br><br>
+작업이 끝난 뒤에는 한 차례 물을 흘려보내는 것으로 마무리하기보다 안전한 범위에서 배수 시험을 진행하여 실제 사용 환경에서도 문제가 없는지 확인하는 것이 좋습니다. 물이 원활하게 내려가는지, 연결부에서 누수가 발생하지 않는지, 다른 배수구에서 역류 현상이 나타나지 않는지를 함께 살펴야 합니다.
+<br><br>
+이처럼 봉산동하수구고압세척은 막힘의 원인에 맞춰 필요한 구간을 정비하는 방식으로 진행할 때 더욱 효율적입니다. 작업 범위를 적절하게 설정하면 불필요한 배관 교체나 추가 공사를 줄일 수 있으며, 고객도 작업 내용과 비용을 충분히 이해한 상태에서 합리적인 선택을 할 수 있습니다.
+
+<h2 style='font-size:26px;' align='left'>저렴한 가격으로 배관 찌꺼기를 제거하는 비용 절감 방법</h2>
+
+하수구 고압세척을 알아보는 고객들이 가장 부담스럽게 생각하는 부분은 작업 비용입니다. 배관 내부의 상태를 직접 확인하기 어렵기 때문에 어느 정도의 작업이 필요한지 판단하기 힘들고, 처음 예상했던 금액보다 높은 비용이 발생하지 않을까 걱정하는 경우도 많습니다.
+<br><br>
+하지만 모든 하수구 막힘 현장에 동일한 작업 비용이 적용되는 것은 아닙니다. 막힘이 발생한 위치와 배관의 길이, 오염물의 종류, 장비 사용 범위, 작업 공간의 접근성 등에 따라 견적은 달라질 수 있습니다. 따라서 저렴한 가격으로 해결하려면 단순히 가장 낮은 금액을 제시하는 업체를 선택하는 것보다 실제로 필요한 작업 범위를 확인하는 것이 중요합니다.
+<br><br>
+예를 들어 안성시 봉산동의 주택에서 배수관 일부에 기름때가 쌓여 물이 느리게 내려가는 상황이라면 해당 구간을 중심으로 세척하는 방법을 고려할 수 있습니다. 배관 전체에 오염물이 쌓여 있지 않고 구조적인 문제도 없다면 넓은 범위의 공사 없이 필요한 부분만 정비하여 비용 부담을 줄일 가능성이 있습니다.
+<br><br>
+<b>하수구 고압세척 비용에 영향을 주는 주요 항목</b>
+<br>
+<li>막힘이 발생한 배관의 위치와 전체 작업 거리</li>
+<li>배관 내부에 쌓인 기름때와 침전물의 양</li>
+<li>배관 내시경 촬영 및 추가 점검 필요 여부</li>
+<li>고압세척 장비의 사용 범위와 작업 난이도</li>
+<li>배관 파손이나 연결부 손상에 따른 추가 수리 여부</li>
+<li>출장비와 야간 및 휴일 작업에 따른 추가 요금</li>
+<br>
+봉산동하수구고압세척을 의뢰할 때는 전화 상담에서 안내받은 금액이 기본 출장비인지, 실제 세척 작업까지 포함한 금액인지 구분해야 합니다. 기본 비용이 저렴하더라도 장비 사용료와 추가 작업비가 별도로 책정된다면 최종적으로 부담해야 하는 금액은 달라질 수 있습니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">비용 확인 항목</th><th style="background-color: lightblue; text-align:center">확인해야 할 내용</th></tr>
+<tr><td>출장비</td><td>작업비에 포함되는지 확인</td></tr>
+<tr><td>고압세척 비용</td><td>기본 세척 범위와 추가 구간 비용 확인</td></tr>
+<tr><td>내시경 점검비</td><td>별도 비용 발생 여부 확인</td></tr>
+<tr><td>추가 작업비</td><td>작업 전 고객 동의 절차 확인</td></tr>
+<tr><td>사후관리</td><td>재방문 및 무상수리 적용 조건 확인</td></tr>
+</table>
+<br>
+합리적인 견적을 받기 위해서는 현재 발생하고 있는 증상을 가능한 한 구체적으로 전달하는 것이 좋습니다. 물이 전혀 내려가지 않는 상태인지, 조금씩 내려가는 상태인지, 다른 배수구에서도 역류가 발생하는지 등을 설명하면 필요한 장비와 예상 작업 범위를 판단하는 데 도움이 됩니다.
+<br><br>
+또한 이전에 배관 세척을 받은 적이 있다면 당시 작업 내용과 막힘이 재발하기까지 걸린 기간을 함께 전달하는 것이 좋습니다. 짧은 기간 안에 문제가 반복된다면 단순한 이물질 막힘 외에도 배관의 기울기나 구조적인 이상을 확인해야 할 수 있습니다. 원인을 제대로 해결하지 못한 채 반복적으로 세척 비용을 지출하는 상황은 피하는 것이 좋습니다.
+<br><br>
+저렴한 작업비를 유지하는 데 있어 중요한 또 하나의 요소는 불필요한 공사를 줄이는 것입니다. 배관이 정상적인 형태를 유지하고 있으며 오염물 제거만으로 배수 기능을 회복할 수 있다면 철거와 교체 작업을 생략할 수 있습니다. 다만 실제로 배관이 파손된 경우에는 세척만 반복하는 것보다 적절한 보수가 장기적으로 경제적일 수 있습니다.
+<br><br>
+<b>저렴한 고압세척이란 단순히 초기 견적이 낮은 작업이 아니라 필요한 작업을 적절한 범위에서 진행하고 최종 비용까지 합리적으로 관리하는 작업을 의미합니다.</b>
+<br><br>
+세척 이후 동일한 문제가 발생했을 때 적용되는 사후관리 조건도 확인할 필요가 있습니다. 무상 재방문이 가능한 기간과 적용 범위는 업체마다 다를 수 있으며, 새로운 이물질 유입이나 배관 파손으로 발생한 막힘은 별도 비용이 청구될 수 있습니다. 이러한 내용을 작업 전에 확인하면 예상하지 못한 추가 지출을 줄이고 더욱 만족스러운 배관 관리를 할 수 있습니다.
+
+<h2 style='font-size:26px;' align='left'>고압세척 이후 배수 상태 개선과 하수구 재발 방지 관리</h2>
+
+배관 내부에 쌓여 있던 기름때와 각종 생활 찌꺼기가 적절하게 제거되면 물이 지나갈 수 있는 공간이 넓어지면서 배수 기능이 개선될 수 있습니다. 이전에는 물을 사용할 때마다 배수구 주변에 물이 고이거나 불쾌한 소리가 발생했다면 세척 후에는 이러한 증상이 줄어들었는지 확인하는 것이 중요합니다.
+<br><br>
+안성시 봉산동하수구고압세척의 일반적인 작업 사례에서는 배관 내부의 오염물을 제거한 뒤 배수 시험을 실시하여 세척 전후의 상태를 비교할 수 있습니다. 단순히 물이 내려가는 것만 확인하는 것이 아니라 일상적인 사용량에서도 배수가 원활하게 이루어지는지 살펴보는 과정이 필요합니다.
+<br><br>
+하수구 막힘은 한 번 해결했다고 해서 영구적으로 발생하지 않는 문제가 아닙니다. 생활하면서 발생하는 음식물 찌꺼기와 기름 성분, 머리카락, 세제 잔여물 등이 다시 배관 내부에 쌓일 수 있기 때문입니다. 고압세척 이후 올바른 관리 습관을 유지하면 배관이 다시 막히는 가능성을 줄이고 추가적인 수리비 부담도 낮출 수 있습니다.
+<br><br>
+<b>하수구 막힘 재발을 예방하는 생활 관리 방법</b>
+<br>
+<li>프라이팬과 냄비에 남아 있는 기름은 키친타월로 닦은 뒤 세척합니다.</li>
+<li>음식물 찌꺼기가 배수관으로 들어가지 않도록 거름망을 사용합니다.</li>
+<li>욕실 배수구에 쌓인 머리카락과 비누 찌꺼기를 주기적으로 제거합니다.</li>
+<li>물티슈와 휴지, 위생용품 등 물에 잘 풀리지 않는 이물질을 하수구에 버리지 않습니다.</li>
+<li>배수 속도가 느려지거나 이상한 소리가 발생하면 초기에 점검합니다.</li>
+<li>강한 화학 약품을 반복적으로 사용하거나 서로 다른 세정제를 혼합하지 않습니다.</li>
+<br>
+주방에서 발생하는 기름때는 특히 주의해야 합니다. 뜨거운 상태에서는 액체처럼 보이는 기름도 배관 내부에서 온도가 낮아지면 굳을 수 있습니다. 여기에 음식물 찌꺼기가 달라붙으면 시간이 지날수록 오염층이 두꺼워지면서 배수 통로를 좁게 만듭니다. 따라서 기름을 배수구에 직접 흘려보내지 않는 습관이 중요합니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">관리 장소</th><th style="background-color: lightblue; text-align:center">권장 관리 방법</th></tr>
+<tr><td>주방 싱크대</td><td>기름기 제거 및 음식물 거름망 청소</td></tr>
+<tr><td>욕실 하수구</td><td>머리카락과 비누 찌꺼기 제거</td></tr>
+<tr><td>베란다 배수구</td><td>먼지와 흙 등 침전물 유입 방지</td></tr>
+<tr><td>외부 하수구</td><td>낙엽과 토사 유입 여부 확인</td></tr>
+<tr><td>공동배관</td><td>반복적인 배수 불량 발생 시 관리 주체와 점검</td></tr>
+</table>
+<br>
+상가나 음식점처럼 물 사용량이 많고 기름 성분이 자주 유입되는 장소에서는 일반 가정과 비교하여 배관 오염이 빠르게 진행될 수 있습니다. 이러한 환경에서는 배수 상태를 꾸준히 확인하고 사용량과 오염 정도에 맞춰 관리 계획을 세우는 것이 좋습니다. 정해진 기간마다 무조건 고압세척을 실시하기보다는 실제 배관 상태를 기준으로 작업 필요성을 판단하는 것이 경제적입니다.
+<br><br>
+배관 세척을 진행했는데도 하수구 냄새가 계속 올라온다면 다른 원인을 확인해야 합니다. 배수구 트랩에 물이 부족하거나 연결부의 밀폐 상태가 좋지 않은 경우에도 냄새가 발생할 수 있습니다. 악취의 원인이 반드시 배관 내부의 찌꺼기 때문인 것은 아니므로 증상에 맞는 추가 점검이 필요합니다.
+<br><br>
+봉산동하수구고압세척을 통해 비용 부담을 줄이면서 배수 상태를 개선하려면 정확한 원인 파악과 적절한 작업 범위 설정, 세척 후 배수 확인이 함께 이루어져야 합니다. 배관 교체가 필요하지 않은 상황이라면 오염물 제거를 중심으로 작업하여 불필요한 공사 비용을 절약할 수 있습니다.
+<br><br>
+<b>하수구 관리에서 가장 경제적인 방법은 심각한 역류가 발생하기 전에 이상 증상을 발견하고 필요한 부분을 정비하는 것입니다.</b> 평소보다 물이 느리게 내려가거나 배수구에서 반복적으로 소리가 들린다면 무리하게 물을 흘려보내지 말고 상태를 확인하는 것이 좋습니다. 이미 오수가 역류하고 있다면 연결된 배수시설의 사용을 중단하여 피해가 확대되지 않도록 해야 합니다. 적절한 초기 대응과 꾸준한 생활 관리는 쾌적한 주거 환경을 유지하고 반복적인 배관 수리 비용을 줄이는 데 도움이 됩니다.
+
+<h2 style='font-size:26px;' align='left'>자주 묻는 질문</h2>
+
+<div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 봉산동하수구고압세척은 저렴한 비용으로 진행할 수 있나요?</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 배관 파손이나 구조적인 문제가 없고 특정 구간에 쌓인 찌꺼기가 막힘의 원인이라면 필요한 부분만 세척하여 비용 부담을 줄일 수 있습니다. 다만 배관의 길이와 오염 정도, 장비 사용 범위에 따라 금액이 달라질 수 있으므로 작업 전에 출장비와 장비 사용료, 추가 비용 발생 여부가 포함된 견적을 확인하는 것이 좋습니다.</div></div>
+
+<div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 고압세척으로 오래된 기름때와 찌꺼기도 제거할 수 있나요?</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 고압세척은 전용 노즐에서 분사되는 물을 이용하여 배관 벽면에 붙어 있는 기름때와 각종 침전물을 분리하고 배출하는 작업입니다. 일반적인 장비로 제거하기 어려운 오염물에도 효과적일 수 있습니다. 다만 배관의 노후 상태와 오염물의 종류에 따라 제거 가능 범위가 달라지므로 사전 점검을 통해 적합한 세척 방법을 선택해야 합니다.</div></div>
+
+<div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 하수구 고압세척 이후 다시 막히는 것을 예방하려면 어떻게 해야 하나요?</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 주방에서 발생하는 기름과 음식물 찌꺼기를 배수구에 직접 버리지 않고 욕실의 머리카락과 비누 찌꺼기를 주기적으로 제거하는 것이 좋습니다. 배수 속도가 느려지거나 하수구에서 이상한 소리가 발생하면 초기에 점검받는 것도 중요합니다. 평소 올바른 배수구 관리 습관을 유지하면 막힘 재발 가능성과 반복적인 세척 비용을 줄이는 데 도움이 됩니다.</div></div>
+
+전체 글 끝@@@
+matches2:  __  usingchatGPT_MINE 안성시 봉산동하수구고압세척 저렴한 찌꺼기 제거 후기
+text2:  __  usingchatGPT_MINE <h2 style='font-size:26px;' align='left'>하수구에 쌓인 찌꺼기로 발생하는 배수 불량 현상</h2>
+
+안성시 봉산동에서 주택이나 상가를 관리하다 보면 평소에는 문제없이 사용하던 하수구의 물이 갑자기 느리게 내려가거나 배수구 주변에서 불쾌한 냄새가 올라오는 상황을 경험할 수 있습니다. 처음에는 일시적인 현상이라고 생각하여 물을 여러 차례 흘려보내기도 하지만 배관 내부에 찌꺼기가 많이 쌓여 있다면 시간이 지날수록 증상이 심해질 수 있습니다. 이번 글에서는 실제 작업 자료가 별도로 제공되지 않아 일반적인 하수구 막힘 현장을 바탕으로 저렴한 가격에 고압세척을 진행하는 가상의 작업 사례와 관리 방법을 소개하겠습니다.
+<br><br>
+봉산동하수구고압세척이 필요한 대표적인 상황은 배관 내부에 기름때와 생활 오염물이 오랫동안 쌓이면서 물이 지나가는 통로가 좁아진 경우입니다. 주방에서 사용한 기름이나 음식물 찌꺼기, 욕실에서 발생하는 비누 찌꺼기와 머리카락 등이 배관 안쪽에 달라붙으면 처음에는 물이 조금씩 내려가다가 나중에는 배수 자체가 어려워질 수 있습니다.
+<br><br>
+특히 여러 배수시설이 하나의 배관으로 연결된 건물에서는 특정 장소에서 물을 사용했을 때 다른 장소의 하수구에서 물이 올라오는 현상이 나타나기도 합니다. 싱크대에서 설거지를 하는 동안 화장실 바닥 배수구에서 꾸르륵거리는 소리가 들리거나 세탁기를 사용했을 때 베란다 하수구로 물이 넘친다면 연결 배관의 상태를 확인하는 것이 좋습니다.
+<br><br>
+<b>하수구 내부에 찌꺼기가 쌓였을 때 나타나는 대표적인 증상</b>
+<br>
+<li>물을 사용하고 난 뒤 배수구 주변에 물이 오랫동안 고여 있는 현상</li>
+<li>싱크대와 욕실에서 물이 내려가는 속도가 이전보다 느려지는 현상</li>
+<li>하수구에서 꾸르륵거리는 소리와 함께 기포가 올라오는 현상</li>
+<li>배수구를 청소해도 불쾌한 하수구 냄새가 반복되는 현상</li>
+<li>많은 양의 물을 한꺼번에 사용하면 오수가 역류하는 현상</li>
+<br>
+이러한 증상이 나타났다고 해서 반드시 고가의 배관 공사가 필요한 것은 아닙니다. 배수구 입구에 쌓인 이물질이 원인이라면 간단한 청소로 해결할 수 있으며, 배관 깊숙한 곳에 형성된 기름 덩어리나 침전물이 원인이라면 적절한 장비를 활용한 세척으로 배수 기능을 회복할 수 있습니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">막힘 원인</th><th style="background-color: lightblue; text-align:center">주요 특징</th><th style="background-color: lightblue; text-align:center">점검 방법</th></tr>
+<tr><td>기름때</td><td>배관 내부에 단단하게 부착</td><td>내시경 및 배수 점검</td></tr>
+<tr><td>음식물 찌꺼기</td><td>배수 속도 저하</td><td>이물질 제거</td></tr>
+<tr><td>토사 및 침전물</td><td>배관 하부에 퇴적</td><td>배관 내부 확인</td></tr>
+<tr><td>복합 오염물</td><td>반복적인 막힘과 역류</td><td>고압세척 검토</td></tr>
+</table>
+<br>
+하수구가 막혔을 때 비용을 줄이려면 무조건 강력한 장비를 사용하는 것보다 막힘의 위치와 원인을 먼저 파악해야 합니다. 배관 입구의 문제인지, 건물 내부의 연결 배관 문제인지, 외부로 이어지는 메인 배관의 문제인지에 따라 필요한 작업 범위가 달라지기 때문입니다.
+<br><br>
+봉산동하수구고압세척 작업에서도 이러한 구분이 중요합니다. 배관 전체를 교체하거나 바닥을 철거하지 않고도 오염물을 제거하여 정상적인 물 흐름을 확보할 수 있는 경우가 있기 때문입니다. 반대로 배관이 파손되었거나 심하게 변형된 상태라면 세척만으로 해결하기 어려울 수 있으므로 사전 점검을 통해 적합한 작업 방법을 선택해야 합니다.
+<br><br>
+물이 조금이라도 내려간다는 이유로 점검을 미루는 것도 주의해야 합니다. 배관 내부에 남아 있는 찌꺼기가 계속해서 새로운 오염물을 붙잡으면서 막힘 범위가 확대될 수 있습니다. 초기 배수 불량 단계에서 필요한 부분만 정비하면 작업 시간과 비용을 함께 줄이는 데 도움이 됩니다. 작은 이상 증상부터 확인하는 것이 불필요한 지출을 예방하는 첫 번째 관리 방법입니다.
+
+<h2 style='font-size:26px;' align='left'>배관 내부 점검과 합리적인 고압세척 작업 과정</h2>
+
+하수구 막힘을 해결하는 과정에서 가장 중요한 부분은 배관 내부의 상태를 정확하게 확인하는 것입니다. 안성시 봉산동의 일반적인 배수 불량 현장을 예로 들면 먼저 고객이 불편을 느끼는 장소와 증상이 시작된 시점을 확인하고, 어떤 배수시설을 사용할 때 문제가 발생하는지 살펴보는 과정부터 진행할 수 있습니다.
+<br><br>
+주방 싱크대에서만 물이 내려가지 않는다면 주방 전용 배수관을 우선적으로 확인하고, 욕실과 베란다 등 여러 장소에서 동시에 배수 불량이 발생한다면 공동으로 연결된 배관까지 점검 범위를 확대해야 합니다. 이러한 과정 없이 처음부터 넓은 구간의 고압세척을 진행하면 실제로 필요한 작업보다 비용이 높아질 수 있습니다.
+<br><br>
+봉산동하수구고압세척 작업은 배관의 재질과 굵기, 연결 구조, 오염물의 종류 등을 고려하여 진행하는 것이 중요합니다. 고압세척 장비는 압축된 물을 전용 노즐로 분사하여 배관 벽면에 붙어 있는 오염물을 분리하고 배출하는 방식입니다. 단순히 막힌 부분에 구멍을 만드는 것과 달리 배관 내부에 남아 있는 찌꺼기를 함께 제거하는 데 도움이 됩니다.
+<br><br>
+<b>효율적인 하수구 고압세척 작업 순서</b>
+<br>
+<li>배수 불량이 발생한 위치와 사용 환경을 확인합니다.</li>
+<li>배수구 입구와 연결 배관의 상태를 점검합니다.</li>
+<li>필요한 경우 배관 내시경을 활용하여 오염물의 위치를 확인합니다.</li>
+<li>배관 상태에 적합한 세척 범위와 예상 비용을 안내합니다.</li>
+<li>전용 장비를 이용하여 배관 내부의 찌꺼기를 제거합니다.</li>
+<li>세척 후 배수 시험을 통해 물의 흐름과 역류 여부를 확인합니다.</li>
+<br>
+고압세척 과정에서는 배관의 상태에 맞는 압력 조절이 필요합니다. 오래된 배관이나 연결부가 약해진 배관에 무리하게 높은 압력을 가하면 손상이 발생할 수 있으므로 전문적인 판단을 바탕으로 장비를 사용해야 합니다. 오염물이 많이 쌓여 있다고 해서 처음부터 최대 압력으로 작업하는 것이 좋은 방법은 아닙니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">작업 단계</th><th style="background-color: lightblue; text-align:center">주요 작업 내용</th></tr>
+<tr><td>초기 점검</td><td>막힘 위치와 배수 상태 확인</td></tr>
+<tr><td>내부 확인</td><td>기름때와 침전물의 축적 상태 파악</td></tr>
+<tr><td>장비 선정</td><td>배관 구조에 적합한 장비 선택</td></tr>
+<tr><td>고압세척</td><td>배관 벽면에 부착된 오염물 제거</td></tr>
+<tr><td>마무리 점검</td><td>배수 흐름과 누수 및 역류 여부 확인</td></tr>
+</table>
+<br>
+배관 내부에 오랫동안 쌓인 기름때는 일반적인 배수구 청소만으로 제거하기 어려울 수 있습니다. 기름 성분이 식으면서 굳어지고 여기에 음식물 찌꺼기와 각종 오염물이 달라붙으면 단단한 덩어리가 형성되기 때문입니다. 이런 경우에는 막힌 부분만 관통시키는 것보다 주변에 남아 있는 오염물까지 제거하는 작업이 재발 가능성을 낮추는 데 유리합니다.
+<br><br>
+세척 과정에서 분리된 찌꺼기는 적절한 배출 경로를 확보하여 처리해야 합니다. 제거된 오염물이 다른 배관 구간으로 이동하면서 새로운 막힘을 일으키지 않도록 배출 상태를 확인하는 것도 중요합니다. 작업 전후의 배관 상태를 비교할 수 있다면 어떤 부분이 개선되었는지 이해하기에도 좋습니다.
+<br><br>
+작업이 끝난 뒤에는 한 차례 물을 흘려보내는 것으로 마무리하기보다 안전한 범위에서 배수 시험을 진행하여 실제 사용 환경에서도 문제가 없는지 확인하는 것이 좋습니다. 물이 원활하게 내려가는지, 연결부에서 누수가 발생하지 않는지, 다른 배수구에서 역류 현상이 나타나지 않는지를 함께 살펴야 합니다.
+<br><br>
+이처럼 봉산동하수구고압세척은 막힘의 원인에 맞춰 필요한 구간을 정비하는 방식으로 진행할 때 더욱 효율적입니다. 작업 범위를 적절하게 설정하면 불필요한 배관 교체나 추가 공사를 줄일 수 있으며, 고객도 작업 내용과 비용을 충분히 이해한 상태에서 합리적인 선택을 할 수 있습니다.
+
+<h2 style='font-size:26px;' align='left'>저렴한 가격으로 배관 찌꺼기를 제거하는 비용 절감 방법</h2>
+
+하수구 고압세척을 알아보는 고객들이 가장 부담스럽게 생각하는 부분은 작업 비용입니다. 배관 내부의 상태를 직접 확인하기 어렵기 때문에 어느 정도의 작업이 필요한지 판단하기 힘들고, 처음 예상했던 금액보다 높은 비용이 발생하지 않을까 걱정하는 경우도 많습니다.
+<br><br>
+하지만 모든 하수구 막힘 현장에 동일한 작업 비용이 적용되는 것은 아닙니다. 막힘이 발생한 위치와 배관의 길이, 오염물의 종류, 장비 사용 범위, 작업 공간의 접근성 등에 따라 견적은 달라질 수 있습니다. 따라서 저렴한 가격으로 해결하려면 단순히 가장 낮은 금액을 제시하는 업체를 선택하는 것보다 실제로 필요한 작업 범위를 확인하는 것이 중요합니다.
+<br><br>
+예를 들어 안성시 봉산동의 주택에서 배수관 일부에 기름때가 쌓여 물이 느리게 내려가는 상황이라면 해당 구간을 중심으로 세척하는 방법을 고려할 수 있습니다. 배관 전체에 오염물이 쌓여 있지 않고 구조적인 문제도 없다면 넓은 범위의 공사 없이 필요한 부분만 정비하여 비용 부담을 줄일 가능성이 있습니다.
+<br><br>
+<b>하수구 고압세척 비용에 영향을 주는 주요 항목</b>
+<br>
+<li>막힘이 발생한 배관의 위치와 전체 작업 거리</li>
+<li>배관 내부에 쌓인 기름때와 침전물의 양</li>
+<li>배관 내시경 촬영 및 추가 점검 필요 여부</li>
+<li>고압세척 장비의 사용 범위와 작업 난이도</li>
+<li>배관 파손이나 연결부 손상에 따른 추가 수리 여부</li>
+<li>출장비와 야간 및 휴일 작업에 따른 추가 요금</li>
+<br>
+봉산동하수구고압세척을 의뢰할 때는 전화 상담에서 안내받은 금액이 기본 출장비인지, 실제 세척 작업까지 포함한 금액인지 구분해야 합니다. 기본 비용이 저렴하더라도 장비 사용료와 추가 작업비가 별도로 책정된다면 최종적으로 부담해야 하는 금액은 달라질 수 있습니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">비용 확인 항목</th><th style="background-color: lightblue; text-align:center">확인해야 할 내용</th></tr>
+<tr><td>출장비</td><td>작업비에 포함되는지 확인</td></tr>
+<tr><td>고압세척 비용</td><td>기본 세척 범위와 추가 구간 비용 확인</td></tr>
+<tr><td>내시경 점검비</td><td>별도 비용 발생 여부 확인</td></tr>
+<tr><td>추가 작업비</td><td>작업 전 고객 동의 절차 확인</td></tr>
+<tr><td>사후관리</td><td>재방문 및 무상수리 적용 조건 확인</td></tr>
+</table>
+<br>
+합리적인 견적을 받기 위해서는 현재 발생하고 있는 증상을 가능한 한 구체적으로 전달하는 것이 좋습니다. 물이 전혀 내려가지 않는 상태인지, 조금씩 내려가는 상태인지, 다른 배수구에서도 역류가 발생하는지 등을 설명하면 필요한 장비와 예상 작업 범위를 판단하는 데 도움이 됩니다.
+<br><br>
+또한 이전에 배관 세척을 받은 적이 있다면 당시 작업 내용과 막힘이 재발하기까지 걸린 기간을 함께 전달하는 것이 좋습니다. 짧은 기간 안에 문제가 반복된다면 단순한 이물질 막힘 외에도 배관의 기울기나 구조적인 이상을 확인해야 할 수 있습니다. 원인을 제대로 해결하지 못한 채 반복적으로 세척 비용을 지출하는 상황은 피하는 것이 좋습니다.
+<br><br>
+저렴한 작업비를 유지하는 데 있어 중요한 또 하나의 요소는 불필요한 공사를 줄이는 것입니다. 배관이 정상적인 형태를 유지하고 있으며 오염물 제거만으로 배수 기능을 회복할 수 있다면 철거와 교체 작업을 생략할 수 있습니다. 다만 실제로 배관이 파손된 경우에는 세척만 반복하는 것보다 적절한 보수가 장기적으로 경제적일 수 있습니다.
+<br><br>
+<b>저렴한 고압세척이란 단순히 초기 견적이 낮은 작업이 아니라 필요한 작업을 적절한 범위에서 진행하고 최종 비용까지 합리적으로 관리하는 작업을 의미합니다.</b>
+<br><br>
+세척 이후 동일한 문제가 발생했을 때 적용되는 사후관리 조건도 확인할 필요가 있습니다. 무상 재방문이 가능한 기간과 적용 범위는 업체마다 다를 수 있으며, 새로운 이물질 유입이나 배관 파손으로 발생한 막힘은 별도 비용이 청구될 수 있습니다. 이러한 내용을 작업 전에 확인하면 예상하지 못한 추가 지출을 줄이고 더욱 만족스러운 배관 관리를 할 수 있습니다.
+
+<h2 style='font-size:26px;' align='left'>고압세척 이후 배수 상태 개선과 하수구 재발 방지 관리</h2>
+
+배관 내부에 쌓여 있던 기름때와 각종 생활 찌꺼기가 적절하게 제거되면 물이 지나갈 수 있는 공간이 넓어지면서 배수 기능이 개선될 수 있습니다. 이전에는 물을 사용할 때마다 배수구 주변에 물이 고이거나 불쾌한 소리가 발생했다면 세척 후에는 이러한 증상이 줄어들었는지 확인하는 것이 중요합니다.
+<br><br>
+안성시 봉산동하수구고압세척의 일반적인 작업 사례에서는 배관 내부의 오염물을 제거한 뒤 배수 시험을 실시하여 세척 전후의 상태를 비교할 수 있습니다. 단순히 물이 내려가는 것만 확인하는 것이 아니라 일상적인 사용량에서도 배수가 원활하게 이루어지는지 살펴보는 과정이 필요합니다.
+<br><br>
+하수구 막힘은 한 번 해결했다고 해서 영구적으로 발생하지 않는 문제가 아닙니다. 생활하면서 발생하는 음식물 찌꺼기와 기름 성분, 머리카락, 세제 잔여물 등이 다시 배관 내부에 쌓일 수 있기 때문입니다. 고압세척 이후 올바른 관리 습관을 유지하면 배관이 다시 막히는 가능성을 줄이고 추가적인 수리비 부담도 낮출 수 있습니다.
+<br><br>
+<b>하수구 막힘 재발을 예방하는 생활 관리 방법</b>
+<br>
+<li>프라이팬과 냄비에 남아 있는 기름은 키친타월로 닦은 뒤 세척합니다.</li>
+<li>음식물 찌꺼기가 배수관으로 들어가지 않도록 거름망을 사용합니다.</li>
+<li>욕실 배수구에 쌓인 머리카락과 비누 찌꺼기를 주기적으로 제거합니다.</li>
+<li>물티슈와 휴지, 위생용품 등 물에 잘 풀리지 않는 이물질을 하수구에 버리지 않습니다.</li>
+<li>배수 속도가 느려지거나 이상한 소리가 발생하면 초기에 점검합니다.</li>
+<li>강한 화학 약품을 반복적으로 사용하거나 서로 다른 세정제를 혼합하지 않습니다.</li>
+<br>
+주방에서 발생하는 기름때는 특히 주의해야 합니다. 뜨거운 상태에서는 액체처럼 보이는 기름도 배관 내부에서 온도가 낮아지면 굳을 수 있습니다. 여기에 음식물 찌꺼기가 달라붙으면 시간이 지날수록 오염층이 두꺼워지면서 배수 통로를 좁게 만듭니다. 따라서 기름을 배수구에 직접 흘려보내지 않는 습관이 중요합니다.
+<br><br>
+<table border='1' style="text-align:center">
+<tr><th style="background-color: lightblue; text-align:center">관리 장소</th><th style="background-color: lightblue; text-align:center">권장 관리 방법</th></tr>
+<tr><td>주방 싱크대</td><td>기름기 제거 및 음식물 거름망 청소</td></tr>
+<tr><td>욕실 하수구</td><td>머리카락과 비누 찌꺼기 제거</td></tr>
+<tr><td>베란다 배수구</td><td>먼지와 흙 등 침전물 유입 방지</td></tr>
+<tr><td>외부 하수구</td><td>낙엽과 토사 유입 여부 확인</td></tr>
+<tr><td>공동배관</td><td>반복적인 배수 불량 발생 시 관리 주체와 점검</td></tr>
+</table>
+<br>
+상가나 음식점처럼 물 사용량이 많고 기름 성분이 자주 유입되는 장소에서는 일반 가정과 비교하여 배관 오염이 빠르게 진행될 수 있습니다. 이러한 환경에서는 배수 상태를 꾸준히 확인하고 사용량과 오염 정도에 맞춰 관리 계획을 세우는 것이 좋습니다. 정해진 기간마다 무조건 고압세척을 실시하기보다는 실제 배관 상태를 기준으로 작업 필요성을 판단하는 것이 경제적입니다.
+<br><br>
+배관 세척을 진행했는데도 하수구 냄새가 계속 올라온다면 다른 원인을 확인해야 합니다. 배수구 트랩에 물이 부족하거나 연결부의 밀폐 상태가 좋지 않은 경우에도 냄새가 발생할 수 있습니다. 악취의 원인이 반드시 배관 내부의 찌꺼기 때문인 것은 아니므로 증상에 맞는 추가 점검이 필요합니다.
+<br><br>
+봉산동하수구고압세척을 통해 비용 부담을 줄이면서 배수 상태를 개선하려면 정확한 원인 파악과 적절한 작업 범위 설정, 세척 후 배수 확인이 함께 이루어져야 합니다. 배관 교체가 필요하지 않은 상황이라면 오염물 제거를 중심으로 작업하여 불필요한 공사 비용을 절약할 수 있습니다.
+<br><br>
+<b>하수구 관리에서 가장 경제적인 방법은 심각한 역류가 발생하기 전에 이상 증상을 발견하고 필요한 부분을 정비하는 것입니다.</b> 평소보다 물이 느리게 내려가거나 배수구에서 반복적으로 소리가 들린다면 무리하게 물을 흘려보내지 말고 상태를 확인하는 것이 좋습니다. 이미 오수가 역류하고 있다면 연결된 배수시설의 사용을 중단하여 피해가 확대되지 않도록 해야 합니다. 적절한 초기 대응과 꾸준한 생활 관리는 쾌적한 주거 환경을 유지하고 반복적인 배관 수리 비용을 줄이는 데 도움이 됩니다.
+<h2 style='font-size:26px;' align='left'>자주 묻는 질문</h2>
+<div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 봉산동하수구고압세척은 저렴한 비용으로 진행할 수 있나요?</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 배관 파손이나 구조적인 문제가 없고 특정 구간에 쌓인 찌꺼기가 막힘의 원인이라면 필요한 부분만 세척하여 비용 부담을 줄일 수 있습니다. 다만 배관의 길이와 오염 정도, 장비 사용 범위에 따라 금액이 달라질 수 있으므로 작업 전에 출장비와 장비 사용료, 추가 비용 발생 여부가 포함된 견적을 확인하는 것이 좋습니다.</div></div>
+
+<div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 고압세척으로 오래된 기름때와 찌꺼기도 제거할 수 있나요?</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 고압세척은 전용 노즐에서 분사되는 물을 이용하여 배관 벽면에 붙어 있는 기름때와 각종 침전물을 분리하고 배출하는 작업입니다. 일반적인 장비로 제거하기 어려운 오염물에도 효과적일 수 있습니다. 다만 배관의 노후 상태와 오염물의 종류에 따라 제거 가능 범위가 달라지므로 사전 점검을 통해 적합한 세척 방법을 선택해야 합니다.</div></div>
+
+<div class="qa-item" style="margin:14px 0; padding:14px 18px; background:#f5f5f5; border-left:4px solid #4a90e2;"><div class="qa-q" style="font-weight:700; color:#1a1a1a;">Q. 하수구 고압세척 이후 다시 막히는 것을 예방하려면 어떻게 해야 하나요?</div><div class="qa-a" style="margin-top:8px; color:#333;">A. 주방에서 발생하는 기름과 음식물 찌꺼기를 배수구에 직접 버리지 않고 욕실의 머리카락과 비누 찌꺼기를 주기적으로 제거하는 것이 좋습니다. 배수 속도가 느려지거나 하수구에서 이상한 소리가 발생하면 초기에 점검받는 것도 중요합니다. 평소 올바른 배수구 관리 습관을 유지하면 막힘 재발 가능성과 반복적인 세척 비용을 줄이는 데 도움이 됩니다.</div></div>
+check_word_length 0
+len(kkq) 10691
+2--now_device_check 03FF0210-04E0-0576-6A06-830700080009
+2--device_check_DB 52006B9C-C707-0000-0000-000000000000
+제목  안성시 봉산동하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+최종 출력값 ---- 아래: 
+하수구에 쌓인 찌꺼기로 발생하는 배수 불량 현상안성시 봉산동에서 주택이나 상가를 관리하다 보면 평소에는 문제없이 사용하던 하수구의 물이 갑자기 느리게 내려가거나 배수구 주변에서 불쾌한 냄새가 올라오는 상황을 경험할 수 있습니다. 처음에는 일시적인 현상이라고 생각하여 물을 여러 차례 흘려보내기도 하지만 배관 내부에 찌꺼기가 많이 쌓여 있다면 시간이 지날수록 증상이 심해질 수 있습니다. 이번 글에서는 실제 작업 자료가 별도로 제공되지 않아 일반적인 하수구 막힘 현장을 바탕으로 저렴한 가격에 고압세척을 진행하는 가상의 작업 사례와 관리 방법을 소개하겠습니다.봉산동하수구고압세척이 필요한 대표적인 상황은 배관 내부에 기름때와 생활 오염물이 오랫동안 쌓이면서 물이 지나가는 통로가 좁아진 경우입니다. 주방에서 사용한 기름이나 음식물 찌꺼기, 욕실에서 발생하는 비누 찌꺼기와 머리카락 등이 배관 안쪽에 달라붙으면 처음에는 물이 조금씩 내려가다가 나중에는 배수 자체가 어려워질 수 있습니다.특히 여러 배수시설이 하나의 배관으로 연결된 건물에서는 특정 장소에서 물을 사용했을 때 다른 장소의 하수구에서 물이 올라오는 현상이 나타나기도 합니다. 싱크대에서 설거지를 하는 동안 화장실 바닥 배수구에서 꾸르륵거리는 소리가 들리거나 세탁기를 사용했을 때 베란다 하수구로 물이 넘친다면 연결 배관의 상태를 확인하는 것이 좋습니다.하수구 내부에 찌꺼기가 쌓였을 때 나타나는 대표적인 증상물을 사용하고 난 뒤 배수구 주변에 물이 오랫동안 고여 있는 현상싱크대와 욕실에서 물이 내려가는 속도가 이전보다 느려지는 현상하수구에서 꾸르륵거리는 소리와 함께 기포가 올라오는 현상배수구를 청소해도 불쾌한 하수구 냄새가 반복되는 현상많은 양의 물을 한꺼번에 사용하면 오수가 역류하는 현상이러한 증상이 나타났다고 해서 반드시 고가의 배관 공사가 필요한 것은 아닙니다. 배수구 입구에 쌓인 이물질이 원인이라면 간단한 청소로 해결할 수 있으며, 배관 깊숙한 곳에 형성된 기름 덩어리나 침전물이 원인이라면 적절한 장비를 활용한 세척으로 배수 기능을 회복할 수 있습니다.막힘 원인주요 특징점검 방법기름때배관 내부에 단단하게 부착내시경 및 배수 점검음식물 찌꺼기배수 속도 저하이물질 제거토사 및 침전물배관 하부에 퇴적배관 내부 확인복합 오염물반복적인 막힘과 역류고압세척 검토하수구가 막혔을 때 비용을 줄이려면 무조건 강력한 장비를 사용하는 것보다 막힘의 위치와 원인을 먼저 파악해야 합니다. 배관 입구의 문제인지, 건물 내부의 연결 배관 문제인지, 외부로 이어지는 메인 배관의 문제인지에 따라 필요한 작업 범위가 달라지기 때문입니다.봉산동하수구고압세척 작업에서도 이러한 구분이 중요합니다. 배관 전체를 교체하거나 바닥을 철거하지 않고도 오염물을 제거하여 정상적인 물 흐름을 확보할 수 있는 경우가 있기 때문입니다. 반대로 배관이 파손되었거나 심하게 변형된 상태라면 세척만으로 해결하기 어려울 수 있으므로 사전 점검을 통해 적합한 작업 방법을 선택해야 합니다.물이 조금이라도 내려간다는 이유로 점검을 미루는 것도 주의해야 합니 ...(5992자 생략)... 떻게 해야 하나요?A. 주방에서 발생하는 기름과 음식물 찌꺼기를 배수구에 직접 버리지 않고 욕실의 머리카락과 비누 찌꺼기를 주기적으로 제거하는 것이 좋습니다. 배수 속도가 느려지거나 하수구에서 이상한 소리가 발생하면 초기에 점검받는 것도 중요합니다. 평소 올바른 배수구 관리 습관을 유지하면 막힘 재발 가능성과 반복적인 세척 비용을 줄이는 데 도움이 됩니다.
+✅ 링크 적용 완료 (h2 제외)
+IMAGE_PATH_PATH C:\Users\mycom\Desktop\image2
+['C:\\Users\\mycom\\Desktop\\image2\\titled_image.png']
+title_image ['C:\\Users\\mycom\\Desktop\\image2\\titled_image.png']
+대표 이미지 관련 폴더가 없습니다.
+인물 관련 폴더가 없습니다.
+마지막 이미지 관련 폴더가 없습니다.
+chef 안성시 봉산동하수구고압세척 저렴한 가격으로 찌꺼기 제거한 작업 후기
+iphone_dirs []
+아이폰 관련 폴더가 없습니다.
+image1_10 610개 ['C:\\Users\\mycom\\Desktop\\image2\\combined_image_random.jpg', 'C:\\Users\\mycom\\Desktop\\image2\\하수구막힘강남 변기막힘 물티슈사용으로 오수관까지 역류 (1) - 복사본.jpg', 'C:\\Users\\mycom\\Desktop\\image2\\하수구막힘강남 변기막힘 물티슈사용으로 오수관까지 역류 (1).jpg'] ...
+h2에 들어갈 이미지 최적화 후 크기: 0.019666671752929688 MB
+h2에 들어갈 이미지 업로드 실패: HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: //wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+h2에 들어갈 이미지 최적화 후 크기: 0.018255233764648438 MB
+h2에 들어갈 이미지 업로드 실패: HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: //wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+h2에 들어갈 이미지 최적화 후 크기: 0.020753860473632812 MB
+h2에 들어갈 이미지 업로드 실패: HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: //wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+h2에 들어갈 이미지 최적화 후 크기: 0.022676467895507812 MB
+h2에 들어갈 이미지 업로드 실패: HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: //wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+h2에 들어갈 이미지 최적화 후 크기: 0.0177764892578125 MB
+h2에 들어갈 이미지 업로드 실패: HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: //wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+h2에 들어갈 이미지 최적화 후 크기: 0.020666122436523438 MB
+h2에 들어갈 이미지 업로드 실패: HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: //wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+------------w전체-----------import --------
+에러메세지
+HTTPSConnectionPool(host='sujeonggu.kr', port=443): Max retries exceeded with url: /wp-json/wp/v2/media (Caused by NameResolutionError("HTTPSConnection(host='sujeonggu.kr', port=443): Failed to resolve 'sujeonggu.kr' ([Errno 11001] getaddrinfo failed)"))
+20시 59분 59초
+timeclock 5.0
+asdf 300
+동작중 0
+timeclock 5.0
+asdf 300
+동작중 1
+timeclock 5.0
+asdf 300
+동작중 2
+timeclock 5.0
+asdf 300
+동작중 3
+시작
+File saved to: C:\Users\mycom\Desktop\12-15New워드프레스\logfile.txt
