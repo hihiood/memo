@@ -1,0 +1,85 @@
+[uc-cache] 일치 OK (Chrome v159)
+DOCS_modelChunk not found.
+->new버전으로 동작
+No 'is' chunks with 's' found.
+extracted_text 1. <<5월 5일 공지사항>>@@ 
+2. 네이버 업데이트 일자 5월4일@
+3. 다음 업데이트 예정일 5월 19일@
+4. 5. **2월 1
+프로젝트GPT
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\a\AppData\Local\Temp\4eb0556702e345b0980ce8220194d473.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\a\AppData\Local\Temp\942952de817648abb1bcd9e4c16c5039.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\a\AppData\Local\Temp\52f297c06e6b49cbbb043e38f2e44855.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 드라이버 버전 :: 159
+=========================================
+내 크롬 버전 :: 159
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 159
+[버전체크] 크롬=159 최신=159 드라이버=159
+busy 감지: 자동 해제 후 진행합니다.
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\a\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=159
+[chrome-launch] chrome_major=159, cd_major=159
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] chromedriver 콘솔 창 숨김 적용
+맨위
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\a\AppData\Local\Temp\6d047a20278040d7938aaee12d2eba9f.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\a\AppData\Local\Temp\30e4175e74ce4572bfb9a225e623f210.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\a\AppData\Local\Temp\1c9f5510ae624a008dd732ef5f7705d0.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 드라이버 버전 :: 159
+=========================================
+내 크롬 버전 :: 159
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 159
+[버전체크] 크롬=159 최신=159 드라이버=159
+busy 감지: 자동 해제 후 진행합니다.
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\a\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=159
+[chrome-launch] chrome_major=159, cd_major=159
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] 시도 1/2 실패 (로컬드라이버, 80.4초): SessionNotCreatedException: Message: session not created: cannot connect to chrome at 127.0.0.1:49915
+from chrome not reachable; For documentation on this error, please visit: https://www.
+[chrome-launch] 정리(시도1 실패 후): 이 프로필 크롬 0개 종료 [] / 사용중표시 0개 삭제
+[chrome-launch] 시도 1/2 실패 (로컬드라이버, 75.6초): SessionNotCreatedException: Message: session not created: cannot connect to chrome at 127.0.0.1:50113
+from chrome not reachable; For documentation on this error, please visit: https://www.
+[chrome-launch] 정리(시도1 실패 후): 이 프로필 크롬 0개 종료 [] / 사용중표시 0개 삭제
+시작
+File saved to: D:\A. 바드마스터~굿커스텀 프로그램\네이버 블로그\logfile.txt
+시작
+File saved to: D:\A. 바드마스터~굿커스텀 프로그램\네이버 블로그\logfile.txt
