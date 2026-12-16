@@ -1,0 +1,254 @@
+[uc-cache] 일치 OK (Chrome v159)
+DOCS_modelChunk not found.
+->new버전으로 동작
+No 'is' chunks with 's' found.
+extracted_text 1. <<5월 5일 공지사항>>@@ 
+2. 네이버 업데이트 일자 5월4일@
+3. 다음 업데이트 예정일 5월 19일@
+4. 5. **2월 1
+프로젝트GPT
+맨위
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\a92fa5c2983743b7a7bb39ae86ff163b.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\dbb9911a90154c0da7937768f4fc8618.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\44c34e7207774f3cbed6647fd01449ae.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 드라이버 버전 :: 159
+=========================================
+내 크롬 버전 :: 159
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 159
+[버전체크] 크롬=159 최신=159 드라이버=159
+busy 감지: 자동 해제 후 진행합니다.
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\user\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=159
+[chrome-launch] chrome_major=159, cd_major=159
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] chromedriver 콘솔 창 숨김 적용
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 0.7초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 1.69s
+크롬 all set
+현재 브라우저 언어: ko-KR
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\acfa25e0592d479c966b0104eafa2800.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\ea806a8ff71e4eb69f060090e7b82fc9.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\user\AppData\Local\Temp\e2f3e127445f4fdab0833f47adef1454.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 드라이버 버전 :: 159
+=========================================
+내 크롬 버전 :: 159
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 159
+[버전체크] 크롬=159 최신=159 드라이버=159
+제물포구 자동차 판금도색 잘하는집
+title 제물포구 자동차 판금도색 잘하는집
+제물포구 차량 도색 저렴하게 
+title 제물포구 차량 도색 저렴하게 
+제물포구 자동차 도색 이쁘게 잘합니다
+title 제물포구 자동차 도색 이쁘게 잘합니다
+제물포구 사고차 보험처리는 여기업체
+title 제물포구 사고차 보험처리는 여기업체
+가좌동 자동차공업사 기가 막힌 업체
+title 가좌동 자동차공업사 기가 막힌 업체
+전체 키워드 개수 :
+path C:\Users\user\Desktop\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\이미지
+->valid
+path C:\Users\user\Desktop\블로그\이미지
+->valid
+✅ 모든 이미지 경로 정상 확인!
+
+[image_prompt_별도] 컬럼 없음 → 기능 비활성화
+엑셀 개수 5
+엑셀에 있는 컬럼들: ['제목', '아이디', '비밀번호', '카테고리', '이미지 경로', '맨 앞 2개 이미지', '홈페이지 주소', '전화번호', '지도', '백링크1', '백링크2', '백링크3', 'IP변경']
+Added_Video_insert,Added_Video_insert [None None None None None]
+Slag_making,Slag_making 0    None
+1    None
+2    None
+3    None
+4    None
+dtype: object
+[시작] 맨 앞 2개 이미지 폴더 점검: 폴더 1곳 / 문제 0건
+operate_check DB access----success!!
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 0
+2mt4vjv6
+IPaddress_flask https://sgtestflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  제물포구 자동차 판금도색 잘하는집 제물포구 자동차 판금도색 잘하는집
+----------------------------
+----------------------------
+----------------------------
+check_word :  ['25', '7f']
+selected_elements_raw ['A house that is good at painting car sheet metal in Jemulpo-gu A house that is good at painting car sheet metal in Jemulpo-gu', '제물포구 자동차 판금도색 잘하는집 제물포구 자동차 판금도색 잘하는집', 'ko']
+A house that is good at painting car sheet metal in Jemulpo-gu A house that is good at painting car sheet metal in Jemulpo-gu
+A house that is good at painting car sheet metal in Jemulpo-gu A house that is good at painting car sheet metal in Jemulpo-gu
+[LABSFX-DIAG] ================ no_newproject ================
+[LABSFX-DIAG] current_url : https://flow.google.com/?from=imagefx
+[LABSFX-DIAG] title       : Google Flow - 동영상, 이미지, 맞춤 도구를 위한 AI 크리에이티브 스튜디오
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : False
+[LABSFX-DIAG] 보이는 버튼 18개
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='업로드'
+[LABSFX-DIAG]   btn disabled=True text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='Introducing Nano Banana 3' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='배너 닫기'
+[LABSFX-DIAG]   btn disabled=False text='Meet the new image editor' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='배너 닫기'
+[LABSFX-DIAG]   btn disabled=False text='Layers and SVGs in Flow Tools' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='배너 닫기'
+[LABSFX-DIAG]   btn disabled=False text='spark빠른 흐름' aria=''
+[LABSFX-DIAG]   btn disabled=False text='grid_view프로젝트' aria=''
+[LABSFX-DIAG]   btn disabled=False text='Create ImageMake an image from your idea or reference' aria=''
+[LABSFX-DIAG]   btn disabled=False text='Create VideoTurn your idea or image into a video clip' aria=''
+[LABSFX-DIAG]   btn disabled=False text='이미지 수정Change any detail you want in your image' aria=''
+[LABSFX-DIAG]   btn disabled=False text='Animate ImageBring a still image to life with natural motion' aria=''
+[LABSFX-DIAG]   btn disabled=False text='Create CharacterBuild your character, portrait to full body' aria=''
+[LABSFX-DIAG]   btn disabled=False text='모두 보기arrow_forward' aria='모든 빠른 작업 보기'
+[LABSFX-DIAG]   btn disabled=False text='도움말' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 2개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <tab> text='spark빠른 흐름' value='' checked='true'
+[LABSFX-DIAG]   <tab> text='grid_view프로젝트' value='' checked='false'
+[LABSFX-DIAG] 모델 후보 문구 1개
+[LABSFX-DIAG]   hint 'Introducing Nano Banana 3'
+[LABSFX-DIAG] ================ end ================
+----------------------------import --------
+에러메세지 이미지 만들기
+name 'dirver_IMAGE' is not defined
+감지 안됨
+[image_bard] set_window_position 무시: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.108); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x86bca3]
+	(No symbol) [0x75ba84]
+	(No symbol) [0x54d880]
+	(No symbol) [0x53ca0e]
+	(No symbol) [0x55b2a9]
+	(No symbol) [0x5c3ae2]
+	(No symbol) [0x5e15f9]
+	(No symbol) [0x5bc606]
+	(No symbol) [0x58e866]
+	(No symbol) [0x58f784]
+	(No symbol) [0xd79eee]
+	(No symbol) [0xd92f0c]
+	(No symbol) [0xa19a52]
+	(No symbol) [0xa22183]
+	(No symbol) [0x76ad88]
+	(No symbol) [0x765888]
+	(No symbol) [0x765a35]
+	(No symbol) [0x750847]
+	(No symbol) [0x76685d49]
+	(No symbol) [0x77d7c98b]
+	(No symbol) [0x77d7c911]
+
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+[image_bard] minimize_window 무시: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x86bca3]
+	(No symbol) [0x75ba84]
+	(No symbol) [0x54d6be]
+	(No symbol) [0x58db87]
+	(No symbol) [0x5bc726]
+	(No symbol) [0x5b79a3]
+	(No symbol) [0x5b7370]
+	(No symbol) [0x51f711]
+	(No symbol) [0x51fcc3]
+	(No symbol) [0x5201fd]
+	(No symbol) [0xd79eee]
+	(No symbol) [0xd92f0c]
+	(No symbol) [0xa19a52]
+	(No symbol) [0xa22183]
+	(No symbol) [0x76ad88]
+	(No symbol) [0x51ee70]
+	(No symbol) [0x51e562]
+	(No symbol) [0xdd8181]
+	(No symbol) [0x76685d49]
+	(No symbol) [0x77d7c98b]
+	(No symbol) [0x77d7c911]
+
+[image_bard] set_window_position(2) 무시: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x86bca3]
+	(No symbol) [0x75ba84]
+	(No symbol) [0x54d6be]
+	(No symbol) [0x58db87]
+	(No symbol) [0x5bc726]
+	(No symbol) [0x5b79a3]
+	(No symbol) [0x5b7370]
+	(No symbol) [0x51f711]
+	(No symbol) [0x51fcc3]
+	(No symbol) [0x5201fd]
+	(No symbol) [0xd79eee]
+	(No symbol) [0xd92f0c]
+	(No symbol) [0xa19a52]
+	(No symbol) [0xa22183]
+	(No symbol) [0x76ad88]
+	(No symbol) [0x51ee70]
+	(No symbol) [0x51e562]
+	(No symbol) [0xdd8181]
+	(No symbol) [0x76685d49]
+	(No symbol) [0x77d7c98b]
+	(No symbol) [0x77d7c911]
+
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+60
+13시 16분 08초
+timeclock_forLoop 60.0
+asdf2 3600
+동작중 0
+시작
+File saved to: C:\Users\user\Desktop\블로그\logfile.txt
