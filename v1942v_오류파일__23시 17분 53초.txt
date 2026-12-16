@@ -1,0 +1,67 @@
+----------------------------import --------
+에러메세지44
+'username'
+Traceback (most recent call last):
+  File "Premium_naver_V2171.py", line 33501, in Premium_naver_V2171
+  File "Premium_naver_V2171.py", line 33446, in Premium_naver_V2171.entIDPW_insert_FUNCTION
+KeyError: 'username'
+
+DOCS_modelChunk not found.
+->new버전으로 동작
+No 'is' chunks with 's' found.
+extracted_text 1. <<5월 5일 공지사항>>@@ 
+2. 네이버 업데이트 일자 5월4일@
+3. 다음 업데이트 예정일 5월 19일@
+4. 5. **2월 1
+맨위
+학습chatGPT1
+프로젝트GPT
+이미지 모델 선택: Nano Banana Pro
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\MY\AppData\Local\Temp\244c847afde8407592bd9de0c092f7c0.pyd
+Running main() from the .pyd file...
+Captured output: 158
+내 크롬 버전 :: 158
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\MY\AppData\Local\Temp\91b42064f6644e6889bd9c8069966bc2.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\MY\AppData\Local\Temp\61b2a7e9a0e0427fa0aa62ade0a41b3f.pyd
+Running main() from the .pyd file...
+Captured output: 에러 발생: [WinError 2] 지정된 파일을 찾을 수 없습니다
+내 드라이버 버전 :: 에러 발생: [WinError 2] 지정된 파일을 찾을 수 없습니다
+=========================================
+내 크롬 버전 :: 158
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 에러 발생: [WinError 2] 지정된 파일을 찾을 수 없습니다
+[버전체크] 크롬=158 최신=159 드라이버=None
+크롬 최신본 있음 (설치 158 < 최신 159) - 진행에는 지장 없음
+드라이버 최신화 필요 (드라이버=None / 크롬=158)
+No matching Chromedriver files found.
+[드라이버] chromedriver 158 다운로드 중...
+[드라이버] chromedriver 158 준비 완료 → C:\Users\MY\Downloads\OneDrive_2026-12-16\네이버 블로그\chromedriver_158.exe
+[드라이버] 자동 준비 완료 -> C:\Users\MY\Downloads\OneDrive_2026-12-16\네이버 블로그\chromedriver_158.exe
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\MY\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] 드라이버 버전 조회 실패(chromedriver.exe): FileNotFoundError [WinError 2] 지정된 파일을 찾을 수 없습니다
+[chrome-launch] step1 ok: cd_major=None
+[chrome-launch] chrome_major=158, cd_major=None
+[chrome-launch] 받은 드라이버 사용: C:\Users\MY\Downloads\OneDrive_2026-12-16\네이버 블로그\chromedriver_158.exe (v158)
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] chromedriver 콘솔 창 숨김 적용
+[chrome-launch] chromedriver.exe 없음 -> uc 기본 방식 사용
+[chrome-launch] 실행 성공 (uc 기본(다운로드), 시도 1/2, 4.5초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 5.03s
+크롬 all set
+현재 브라우저 언어: ko-KR
+시작
+File saved to: C:\Users\MY\Downloads\OneDrive_2026-12-16\네이버 블로그\logfile.txt
