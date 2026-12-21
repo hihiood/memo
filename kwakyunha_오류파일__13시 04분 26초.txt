@@ -1,0 +1,453 @@
+[uc-cache] 일치 OK (Chrome v159)
+DOCS_modelChunk not found.
+->new버전으로 동작
+No 'is' chunks with 's' found.
+extracted_text 1. <<5월 5일 공지사항>>@@ 
+2. 네이버 업데이트 일자 5월4일@
+3. 다음 업데이트 예정일 5월 19일@
+4. 5. **2월 1
+프로젝트GPT
+맨위
+profile_input chatGPT10
+use_chatgpt True
+provider_key chatgpt
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\11faf66fca814b24a95cf661923f0e6b.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\c6522b21f4cd48028f15e1b26e4def8b.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\8bb6c90b2f5b4bdfaa7766ce87d2ee79.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 드라이버 버전 :: 159
+=========================================
+내 크롬 버전 :: 159
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 159
+[버전체크] 크롬=159 최신=159 드라이버=159
+{insertreplycomment.get()} chatGPT10
+manual_user_data_dir: C:\Users\user1\chromeCookie\Profile chatGPT10
+[chrome-launch] step1: get chromedriver major
+[chrome-launch] step1 ok: cd_major=159
+[chrome-launch] chrome_major=159, cd_major=159
+[chrome-launch] step2: set profile + options done
+크롬 all set cd_major
+[chrome-launch] step3: uc.Chrome start
+[chrome-launch] chromedriver 콘솔 창 숨김 적용
+[chrome-launch] 실행 성공 (로컬드라이버, 시도 1/2, 2.3초)
+[chrome-launch] step3 ok: uc.Chrome created
+[chrome-launch] elapsed from step1: 4.50s
+크롬 all set
+현재 브라우저 언어: ko-KR
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/Mychromecheck.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\2c6094a130874f64946c6fa79d6d0c8c.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/RealchromeVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\5f03932607eb46f69abb5acbf581833f.pyd
+Running main() from the .pyd file...
+Captured output: 159
+최신 크롬 버전 :: 159
+Downloading https://raw.githubusercontent.com/hihiood/publicTTF/main/driverVersion.cp310-win_amd64.pyd...
+Saved .pyd file to C:\Users\Public\Documents\ESTsoft\CreatorTemp\0702a82edbcd4124a6b2f2188b2239e8.pyd
+Running main() from the .pyd file...
+Captured output: 159
+내 드라이버 버전 :: 159
+=========================================
+내 크롬 버전 :: 159
+최신 크롬 버전 :: 159
+내 드라이버 버전 :: 159
+[버전체크] 크롬=159 최신=159 드라이버=159
+미추홀구 주안동 에어컨냉난방기설치 수리 
+title 미추홀구 주안동 에어컨냉난방기설치 수리 
+미추홀구 숭의동 에어컨냉난방기설치 수리 
+title 미추홀구 숭의동 에어컨냉난방기설치 수리 
+미추홀구 용현동 에어컨냉난방기설치 수리 
+title 미추홀구 용현동 에어컨냉난방기설치 수리 
+미추홀구 학익동 에어컨냉난방기설치 수리 
+title 미추홀구 학익동 에어컨냉난방기설치 수리 
+미추홀구 도화동 에어컨냉난방기설치 수리 
+title 미추홀구 도화동 에어컨냉난방기설치 수리 
+미추홀구 관교동 에어컨냉난방기설치 수리 
+title 미추홀구 관교동 에어컨냉난방기설치 수리 
+미추홀구 문학동 에어컨냉난방기설치 수리 
+title 미추홀구 문학동 에어컨냉난방기설치 수리 
+남동구 구월동 에어컨냉난방기설치 수리 
+title 남동구 구월동 에어컨냉난방기설치 수리 
+전체 키워드 개수 :
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+path C:\Users\user1\Desktop\블로그\이미지
+->valid
+✅ 모든 이미지 경로 정상 확인!
+
+[image_prompt_별도] 컬럼 없음 → 기능 비활성화
+엑셀 개수 8
+엑셀에 있는 컬럼들: ['제목', '아이디', '비밀번호', '카테고리', '이미지 경로', '맨 앞 2개 이미지', '홈페이지 주소', '전화번호', '지도', '백링크1', '백링크2', '백링크3', 'IP변경']
+Added_Video_insert,Added_Video_insert [None None None None None None None None]
+Slag_making,Slag_making 0    None
+1    None
+2    None
+3    None
+4    None
+5    None
+6    None
+7    None
+dtype: object
+[시작] 맨 앞 2개 이미지 폴더 점검: 폴더 1곳 / 문제 0건
+operate_check DB access----success!!
+타이틀에 ['네이버 : 로그인', '로그인', '네이버'] 포함된 Chrome 창이 없습니다.
+지금 아이디 :
+excel_counter 0
+tkarhdvkf777
+IPaddress_flask https://sgtestflask.customprogram.co.kr/
+************************************************************
+*************************google***********************************
+************************************************************
+************************************************************
+************************************************************
+************************************************************
+***************************daum*********************************
+************************************************************
+[image_bard] dirver_IMAGE 미설정([수동] 로그인 경로 아님) -> driver_gpt23 사용
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리 
+----------------------------
+----------------------------
+----------------------------
+check_word :  []
+selected_elements_raw []
+
+
+[image_bard] 프로젝트 탭 확보
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/a393f182-00f2-4022-987d-be2075aa08e4
+[LABSFX-DIAG] title       : Google Flow - 12월 21 - 12:49
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : True
+[LABSFX-DIAG] 보이는 버튼 25개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='dashboard' aria='전체 미디어'
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new' aria='캐릭터'
+[LABSFX-DIAG]   btn disabled=False text='movie' aria='장면'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='고급 필터'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='forum' aria='세션 기록 열기'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='right_panel_close' aria='닫기'
+[LABSFX-DIAG]   btn disabled=False text='그리드를 컬렉션으로 정리해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='무엇을 할 수 있는지 알려 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='개념을 프롬프트로 변환해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 0개  <- 모델 목록은 여기
+[LABSFX-DIAG] 모델 후보 문구 1개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] 입력요소 3개  <- 프롬프트 상자는 여기
+[LABSFX-DIAG]   in <input> ce='' role='' ph='' aria='수정 가능한 텍스트' vis=True 184x26 val='12월 21 - 12:49'
+[LABSFX-DIAG]   in <div> ce='true' role='textbox' ph='' aria='무엇을 만들고 싶으신가요?' vis=True 272x76 val='create image[[]]  please related image p'
+[LABSFX-DIAG]   in <textarea> ce='' role='' ph='' aria='' vis=False 0x0 val=''
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 라디오 못찾음 -> 그대로 진행
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/a393f182-00f2-4022-987d-be2075aa08e4
+[LABSFX-DIAG] title       : Google Flow - 12월 21 - 12:49
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : True
+[LABSFX-DIAG] 보이는 버튼 28개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='dashboard' aria='전체 미디어'
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new' aria='캐릭터'
+[LABSFX-DIAG]   btn disabled=False text='movie' aria='장면'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='고급 필터'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='forum' aria='세션 기록 열기'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='right_panel_close' aria='닫기'
+[LABSFX-DIAG]   btn disabled=False text='그리드를 컬렉션으로 정리해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='무엇을 할 수 있는지 알려 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='개념을 프롬프트로 변환해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 3' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 3개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 3' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 4개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 3'
+[LABSFX-DIAG] 입력요소 3개  <- 프롬프트 상자는 여기
+[LABSFX-DIAG]   in <input> ce='' role='' ph='' aria='수정 가능한 텍스트' vis=True 184x26 val='12월 21 - 12:49'
+[LABSFX-DIAG]   in <div> ce='true' role='textbox' ph='' aria='무엇을 만들고 싶으신가요?' vis=True 272x76 val='create image[[]]  please related image p'
+[LABSFX-DIAG]   in <textarea> ce='' role='' ph='' aria='' vis=False 0x0 val=''
+[LABSFX-DIAG] ================ end ================
+[image_bard] 모델 우선순위 ['nanobanana2.1', 'nanobanana2', 'nanobanana3'] (요청='Nano Banana 2')
+[image_bard] 모델 클릭: '🍌 Nano Banana 2.1' (기준=nanobanana2.1)
+[image_bard] x4 선택: False
+[image_bard] dirver_IMAGE 미설정([수동] 로그인 경로 아님) -> driver_gpt23 사용
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리 
+----------------------------
+----------------------------
+----------------------------
+check_word :  []
+selected_elements_raw []
+
+
+[image_bard] 프로젝트 탭 확보
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/33b547f2-b79d-444c-9337-56895d08cc7b
+[LABSFX-DIAG] title       : Google Flow - 12월 21 - 12:54
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : True
+[LABSFX-DIAG] 보이는 버튼 25개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='dashboard' aria='전체 미디어'
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new' aria='캐릭터'
+[LABSFX-DIAG]   btn disabled=False text='movie' aria='장면'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='고급 필터'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='forum' aria='세션 기록 열기'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='right_panel_close' aria='닫기'
+[LABSFX-DIAG]   btn disabled=False text='Omni로 동영상 편집해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='생성 비용에 대해 알려 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='시각적 무드보드를 만들어 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 0개  <- 모델 목록은 여기
+[LABSFX-DIAG] 모델 후보 문구 1개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] 입력요소 3개  <- 프롬프트 상자는 여기
+[LABSFX-DIAG]   in <input> ce='' role='' ph='' aria='수정 가능한 텍스트' vis=True 184x26 val='12월 21 - 12:54'
+[LABSFX-DIAG]   in <div> ce='true' role='textbox' ph='' aria='무엇을 만들고 싶으신가요?' vis=True 272x76 val='create image[[]]  please related image p'
+[LABSFX-DIAG]   in <textarea> ce='' role='' ph='' aria='' vis=False 0x0 val=''
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 라디오 못찾음 -> 그대로 진행
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/33b547f2-b79d-444c-9337-56895d08cc7b
+[LABSFX-DIAG] title       : Google Flow - 12월 21 - 12:54
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : True
+[LABSFX-DIAG] 보이는 버튼 28개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='dashboard' aria='전체 미디어'
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new' aria='캐릭터'
+[LABSFX-DIAG]   btn disabled=False text='movie' aria='장면'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='고급 필터'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='forum' aria='세션 기록 열기'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='right_panel_close' aria='닫기'
+[LABSFX-DIAG]   btn disabled=False text='Omni로 동영상 편집해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='생성 비용에 대해 알려 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='시각적 무드보드를 만들어 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 3' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 3개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 3' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 4개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 3'
+[LABSFX-DIAG] 입력요소 3개  <- 프롬프트 상자는 여기
+[LABSFX-DIAG]   in <input> ce='' role='' ph='' aria='수정 가능한 텍스트' vis=True 184x26 val='12월 21 - 12:54'
+[LABSFX-DIAG]   in <div> ce='true' role='textbox' ph='' aria='무엇을 만들고 싶으신가요?' vis=True 272x76 val='create image[[]]  please related image p'
+[LABSFX-DIAG]   in <textarea> ce='' role='' ph='' aria='' vis=False 0x0 val=''
+[LABSFX-DIAG] ================ end ================
+[image_bard] 모델 우선순위 ['nanobanana2.1', 'nanobanana2', 'nanobanana3'] (요청='Nano Banana 2')
+[image_bard] 모델 클릭: '🍌 Nano Banana 2.1' (기준=nanobanana2.1)
+[image_bard] x4 선택: False
+[image_bard] dirver_IMAGE 미설정([수동] 로그인 경로 아님) -> driver_gpt23 사용
+type of driver error check :: 
+<class 'undetected_chromedriver.Chrome'>
+----------------------------
+----------------------------
+----------------------------
+번역 전 내용 :  미추홀구 주안동 에어컨냉난방기설치 수리  미추홀구 주안동 에어컨냉난방기설치 수리 
+----------------------------
+----------------------------
+----------------------------
+check_word :  []
+selected_elements_raw []
+
+
+[image_bard] 프로젝트 탭 확보
+펼치기 못 본 채 타임아웃 -> fallback
+[LABSFX-DIAG] ================ panel_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/c2188a92-e21a-467e-9c5b-89ba8eb9855e
+[LABSFX-DIAG] title       : Google Flow - 12월 21 - 12:59
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : True
+[LABSFX-DIAG] 보이는 버튼 25개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='dashboard' aria='전체 미디어'
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new' aria='캐릭터'
+[LABSFX-DIAG]   btn disabled=False text='movie' aria='장면'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='고급 필터'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='forum' aria='세션 기록 열기'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='right_panel_close' aria='닫기'
+[LABSFX-DIAG]   btn disabled=False text='스토리보드를 개발해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='이미지 수정해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='개념을 프롬프트로 변환해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 0개  <- 모델 목록은 여기
+[LABSFX-DIAG] 모델 후보 문구 1개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG] 입력요소 3개  <- 프롬프트 상자는 여기
+[LABSFX-DIAG]   in <input> ce='' role='' ph='' aria='수정 가능한 텍스트' vis=True 184x26 val='12월 21 - 12:59'
+[LABSFX-DIAG]   in <div> ce='true' role='textbox' ph='' aria='무엇을 만들고 싶으신가요?' vis=True 272x76 val='create image[[]]  please related image p'
+[LABSFX-DIAG]   in <textarea> ce='' role='' ph='' aria='' vis=False 0x0 val=''
+[LABSFX-DIAG] ================ end ================
+[image_bard] 이미지 모드 라디오 못찾음 -> 그대로 진행
+[LABSFX-DIAG] ================ model_menu_opened ================
+[LABSFX-DIAG] current_url : https://flow.google.com/project/c2188a92-e21a-467e-9c5b-89ba8eb9855e
+[LABSFX-DIAG] title       : Google Flow - 12월 21 - 12:59
+[LABSFX-DIAG] 로그인게이트 : False / 에디터보임 : True
+[LABSFX-DIAG] 보이는 버튼 28개
+[LABSFX-DIAG]   btn disabled=False text='home' aria='홈'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='프로젝트 옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='search' aria='검색'
+[LABSFX-DIAG]   btn disabled=False text='dashboard' aria='전체 미디어'
+[LABSFX-DIAG]   btn disabled=False text='accessibility_new' aria='캐릭터'
+[LABSFX-DIAG]   btn disabled=False text='movie' aria='장면'
+[LABSFX-DIAG]   btn disabled=False text='filter_list' aria='고급 필터'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='미디어 메뉴 추가'
+[LABSFX-DIAG]   btn disabled=False text='help' aria='제품 도움말'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='설정'
+[LABSFX-DIAG]   btn disabled=False text='more_vert' aria='옵션 더보기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='컬렉션 만들기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='도구 만들기'
+[LABSFX-DIAG]   btn disabled=False text='left_panel_close접기' aria=''
+[LABSFX-DIAG]   btn disabled=False text='forum' aria='세션 기록 열기'
+[LABSFX-DIAG]   btn disabled=False text='settings_2' aria='에이전트 설정'
+[LABSFX-DIAG]   btn disabled=False text='right_panel_close' aria='닫기'
+[LABSFX-DIAG]   btn disabled=False text='스토리보드를 개발해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='이미지 수정해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='개념을 프롬프트로 변환해 줘' aria=''
+[LABSFX-DIAG]   btn disabled=False text='close' aria='프롬프트 지우기'
+[LABSFX-DIAG]   btn disabled=False text='add' aria='프롬프트 상자에 소재 추가'
+[LABSFX-DIAG]   btn disabled=False text='arrow_forward' aria='생성 시작'
+[LABSFX-DIAG]   btn disabled=False text='16:9arrow_drop_down' aria='가로세로 비율: 16:9'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1 arrow_drop_down' aria='모델 제품군 선택'
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2 Lite' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 2.1' aria=''
+[LABSFX-DIAG]   btn disabled=False text='🍌 Nano Banana 3' aria=''
+[LABSFX-DIAG] 떠있는 다이얼로그 0개
+[LABSFX-DIAG] 메뉴/옵션/탭 3개  <- 모델 목록은 여기
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2 Lite' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 2.1' value='' checked=''
+[LABSFX-DIAG]   <menuitem> text='🍌 Nano Banana 3' value='' checked=''
+[LABSFX-DIAG] 모델 후보 문구 4개
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2 Lite'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 2.1'
+[LABSFX-DIAG]   hint '🍌 Nano Banana 3'
+[LABSFX-DIAG] 입력요소 3개  <- 프롬프트 상자는 여기
+[LABSFX-DIAG]   in <input> ce='' role='' ph='' aria='수정 가능한 텍스트' vis=True 184x26 val='12월 21 - 12:59'
+[LABSFX-DIAG]   in <div> ce='true' role='textbox' ph='' aria='무엇을 만들고 싶으신가요?' vis=True 272x76 val='create image[[]]  please related image p'
+[LABSFX-DIAG]   in <textarea> ce='' role='' ph='' aria='' vis=False 0x0 val=''
+[LABSFX-DIAG] ================ end ================
+[image_bard] 모델 우선순위 ['nanobanana2.1', 'nanobanana2', 'nanobanana3'] (요청='Nano Banana 2')
+[image_bard] 모델 클릭: '🍌 Nano Banana 2.1' (기준=nanobanana2.1)
+[image_bard] x4 선택: False
+시작
+File saved to: C:\Users\user1\Desktop\블로그\logfile.txt
